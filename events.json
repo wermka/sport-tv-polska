@@ -1,5 +1,54 @@
 {
-  "updatedAt": "2026-11-28T15:29:01.281359+01:00",
+  "updatedAt": "2026-11-28T22:53:09.686576+01:00",
   "source": "Upcoming Polish tennis fixtures from API; TV channel requires Teleman LIVE",
-  "events": []
+  "events": [
+    {
+      "start": "2026-11-29T10:00:00+01:00",
+      "displayUntil": "2026-11-29T14:00:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Finn Reilly – Wojciech Marek",
+      "tournament": "Soma Bay",
+      "matchId": "226007",
+      "matchScheduledStart": "2026-11-29T10:00:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    },
+    {
+      "start": "2026-11-29T13:00:00+01:00",
+      "displayUntil": "2026-11-29T17:00:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Kacper Szymkowiak – Borislav Kirilov",
+      "tournament": "Soma Bay",
+      "matchId": "226012",
+      "matchScheduledStart": "2026-11-29T13:00:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    },
+    {
+      "start": "2026-11-30T10:00:00+01:00",
+      "displayUntil": "2026-11-30T14:00:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Weronika Falkowska – Rositsa Dencheva",
+      "tournament": "Angers",
+      "matchId": "226052",
+      "matchScheduledStart": "2026-11-30T10:00:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    }
+  ]
 }

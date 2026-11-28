@@ -1,79 +1,9 @@
 {
-  "updatedAt": "2026-11-28T15:28:42.221896+01:00",
+  "updatedAt": "2026-11-28T22:51:30.493709+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-11-28T14:00:00+01:00",
-      "end": "2026-11-28T16:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Puchar Davisa - mecz półfinałowy",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-11-28T15:10:00+01:00",
-      "end": "2026-11-28T16:55:00+01:00",
-      "sport": "lekkoatletyka",
-      "name": "Biathlon: Zawody Pucharu Świata w Kontiolahti - sztafeta mieszana",
-      "channel": "TVP Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-11-28T16:00:00+01:00",
-      "end": "2026-11-28T16:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-11-28T16:00:00+01:00",
-      "end": "2026-11-28T18:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Puchar Davisa - mecz półfinałowy",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-11-28T16:25:00+01:00",
-      "end": "2026-11-28T18:15:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup: Ruka Men",
-      "channel": "Eurosport 1",
-      "description": "Finnland ist die zweite Station für die Skispringer in diesem Winter. Vor einem Jahr spielte das Wetter in Ruka nicht mit, der Wettbewerb musste im zweiten Durchgang abgebrochen werden. Davon profitierte der Slowene Anze Lanisek, der nach dem ersten ",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-11-28T16:30:00+01:00",
-      "end": "2026-11-28T18:15:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-11-28T18:15:00+01:00",
-      "end": "2026-11-28T18:45:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-11-28T20:30:00+01:00",
       "end": "2026-11-28T23:00:00+01:00",
@@ -596,7 +526,7 @@
     },
     {
       "start": "2026-12-01T11:55:00+01:00",
-      "end": "2026-12-01T14:00:00+01:00",
+      "end": "2026-12-01T14:05:00+01:00",
       "sport": "pilka",
       "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Avia Świdnik - Górnik Zabrze",
       "channel": "TVP Sport",
@@ -605,7 +535,7 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-01T14:25:00+01:00",
+      "start": "2026-12-01T14:30:00+01:00",
       "end": "2026-12-01T16:30:00+01:00",
       "sport": "pilka",
       "name": "Koszykówka mężczyzn: Eliminacje mistrzostw świata - mecz: Niemcy - Polska",
@@ -740,6 +670,226 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
       "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T07:30:00+01:00",
+      "end": "2026-12-02T08:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T08:30:00+01:00",
+      "end": "2026-12-02T09:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T08:30:00+01:00",
+      "end": "2026-12-02T09:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup: Ruka Men",
+      "channel": "Eurosport 1",
+      "description": "Finnland ist die zweite Station für die Skispringer in diesem Winter. Vor einem Jahr spielte das Wetter in Ruka nicht mit, der Wettbewerb musste im zweiten Durchgang abgebrochen werden. Davon profitierte der Slowene Anze Lanisek, der nach dem ersten ",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T09:15:00+01:00",
+      "end": "2026-12-02T10:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T09:15:00+01:00",
+      "end": "2026-12-02T10:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup: Ruka Men",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T09:50:00+01:00",
+      "end": "2026-12-02T11:40:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna kobiet: Eliminacje mistrzostw świata - mecz barażowy: Polska - Irlandia",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T11:00:00+01:00",
+      "end": "2026-12-02T12:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T11:55:00+01:00",
+      "end": "2026-12-02T14:05:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Siarka Tarnobrzeg - Stal Rzeszów",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T12:00:00+01:00",
+      "end": "2026-12-02T13:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T14:55:00+01:00",
+      "end": "2026-12-02T17:00:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: GKS Tychy - Chrobry Głogów",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T17:10:00+01:00",
+      "end": "2026-12-02T17:55:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna: STS Puchar Polski - studio",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T17:55:00+01:00",
+      "end": "2026-12-02T20:25:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Odra Opole - Ruch Chorzów",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T19:00:00+01:00",
+      "end": "2026-12-02T20:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T20:00:00+01:00",
+      "end": "2026-12-02T21:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T20:25:00+01:00",
+      "end": "2026-12-02T20:55:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna: STS Puchar Polski - studio",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T22:55:00+01:00",
+      "end": "2026-12-03T00:00:00+01:00",
+      "sport": "lekkoatletyka",
+      "name": "Sztafeta zmiany. Tour the Konstytucja",
+      "channel": "TVP 1",
+      "description": "Opowieść o piątej odsłonie projektu edukacyjnego \"Tour the Konstytucja\" wspieranego przez ruchy obywatelskie. Organizatorzy ruszają busem do polskich miast i miasteczek, by rozmawiać o prawach i wolnościach człowieka, demokracji oraz rządach prawa. P",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T23:00:00+01:00",
+      "end": "2026-12-03T00:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-03T01:00:00+01:00",
+      "end": "2026-12-03T07:00:00+01:00",
+      "sport": "tenis",
+      "name": "Golf: Australian Open - 1. dzień",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-03T02:05:00+01:00",
+      "end": "2026-12-03T04:10:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Siarka Tarnobrzeg - Stal Rzeszów",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-03T03:00:00+01:00",
+      "end": "2026-12-03T04:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-03T04:00:00+01:00",
+      "end": "2026-12-03T05:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-03T05:00:00+01:00",
+      "end": "2026-12-03T06:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
+      "channel": "Eurosport 1",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
