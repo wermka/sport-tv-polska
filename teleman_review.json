@@ -1,42 +1,9 @@
 {
-  "updatedAt": "2026-11-29T13:32:49.327102+01:00",
+  "updatedAt": "2026-11-29T16:31:16.643537+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
-    {
-      "dateLabel": "dziś, 29 listopada",
-      "timeLabel": "12:45",
-      "channel": "Eurosport 1",
-      "title": "Skoki narciarskie: Zawody Pucharu Świata w Ruce kwalifikacje",
-      "sport": "skoki",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_participant_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "dziś, 29 listopada",
-      "timeLabel": "14:20",
-      "channel": "TVN",
-      "title": "Skoki narciarskie: Zawody Pucharu Świata w Ruce 1. seria",
-      "sport": "skoki",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_participant_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "dziś, 29 listopada",
-      "timeLabel": "14:20",
-      "channel": "Eurosport 1",
-      "title": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "sport": "skoki",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_participant_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
     {
       "dateLabel": "dziś, 29 listopada",
       "timeLabel": "15:00",
@@ -50,17 +17,6 @@
     },
     {
       "dateLabel": "dziś, 29 listopada",
-      "timeLabel": "15:30",
-      "channel": "TVN",
-      "title": "Skoki narciarskie: Zawody Pucharu Świata w Ruce 2. seria",
-      "sport": "skoki",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_participant_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "dziś, 29 listopada",
       "timeLabel": "17:00",
       "channel": "Polsat Sport 3",
       "title": "Tenis: Puchar Davisa mecz finałowy",
@@ -68,7 +24,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
       "dateLabel": "dziś, 29 listopada",
@@ -79,7 +35,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
       "dateLabel": "wtorek, 1 grudnia",
@@ -90,7 +46,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "national_team_named",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
     },
     {
       "dateLabel": "czwartek, 3 grudnia",
@@ -100,6 +56,39 @@
       "sport": "siatkowka",
       "telemanLiveBadge": true,
       "participantEvidence": "national_team_named",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+    },
+    {
+      "dateLabel": "piątek, 4 grudnia",
+      "timeLabel": "15:40",
+      "channel": "TVP Sport",
+      "title": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "piątek, 4 grudnia",
+      "timeLabel": "15:45",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "piątek, 4 grudnia",
+      "timeLabel": "17:55",
+      "channel": "TVP Sport",
+      "title": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle kwalifikacje",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
       "verified": false,
       "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
     }
