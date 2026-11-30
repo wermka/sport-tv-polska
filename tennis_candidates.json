@@ -1,36 +1,8 @@
 {
-  "updatedAt": "2026-11-29T21:51:11.722682+01:00",
+  "updatedAt": "2026-11-30T15:20:30.440699+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
   "matches": [
-    {
-      "id": 226599,
-      "start": "2026-11-30T10:00:00+01:00",
-      "sport": "tenis",
-      "name": "Jannik Maute – Wojciech Marek",
-      "tournament": "Soma Bay",
-      "tour": "challenger",
-      "tier": "challenger_50",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    },
-    {
-      "id": 226627,
-      "start": "2026-11-30T11:30:00+01:00",
-      "sport": "tenis",
-      "name": "Christopher Papa – Kacper Szymkowiak",
-      "tournament": "Soma Bay",
-      "tour": "challenger",
-      "tier": "challenger_50",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    },
     {
       "id": 226052,
       "start": "2026-12-01T10:00:00+01:00",
