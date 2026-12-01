@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T21:19:45.289126+01:00",
+  "updatedAt": "2026-12-01T09:33:52.598699+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
     {
-      "dateLabel": "wtorek, 1 grudnia",
+      "dateLabel": "dziś, 1 grudnia",
       "timeLabel": "17:55",
       "channel": "TVP Sport",
       "title": "Piłka nożna kobiet: Eliminacje mistrzostw świata mecz barażowy: Polska - Irlandia",
@@ -57,7 +57,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "piątek, 4 grudnia",
@@ -68,7 +68,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "sobota, 5 grudnia",
@@ -86,6 +86,17 @@
       "timeLabel": "12:55",
       "channel": "TVP Sport",
       "title": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "sobota, 5 grudnia",
+      "timeLabel": "15:55",
+      "channel": "TVP 1",
+      "title": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle 1. seria",
       "sport": "skoki",
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
