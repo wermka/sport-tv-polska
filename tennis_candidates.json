@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-02T01:15:25.654045+01:00",
+  "updatedAt": "2026-12-02T16:08:04.633219+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
-  "matches": []
+  "matches": [
+    {
+      "id": 228096,
+      "start": "2026-12-03T10:00:00+01:00",
+      "sport": "tenis",
+      "name": "Veronika Podrez – Weronika Falkowska",
+      "tournament": "Angers",
+      "tour": "challenger",
+      "tier": "wta_125",
+      "doubles": false,
+      "status": "upcoming",
+      "channel": null,
+      "broadcastVerified": false,
+      "polishParticipantConfirmedByApi": true
+    }
+  ]
 }
