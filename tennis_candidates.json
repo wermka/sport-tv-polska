@@ -1,49 +1,6 @@
 {
-  "updatedAt": "2026-12-01T09:32:17.542789+01:00",
+  "updatedAt": "2026-12-02T01:15:25.654045+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
-  "matches": [
-    {
-      "id": 226052,
-      "start": "2026-12-01T11:30:00+01:00",
-      "sport": "tenis",
-      "name": "Weronika Falkowska – Rositsa Dencheva",
-      "tournament": "Angers",
-      "tour": "challenger",
-      "tier": "wta_125",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    },
-    {
-      "id": 227111,
-      "start": "2026-12-01T11:30:00+01:00",
-      "sport": "tenis",
-      "name": "Giles Hussey – Wojciech Marek",
-      "tournament": "Soma Bay",
-      "tour": "challenger",
-      "tier": "challenger_50",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    },
-    {
-      "id": 227113,
-      "start": "2026-12-01T13:00:00+01:00",
-      "sport": "tenis",
-      "name": "Kacper Szymkowiak – Leo Borg",
-      "tournament": "Soma Bay",
-      "tour": "challenger",
-      "tier": "challenger_50",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    }
-  ]
+  "matches": []
 }

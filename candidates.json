@@ -1,119 +1,9 @@
 {
-  "updatedAt": "2026-12-01T09:32:17.614376+01:00",
+  "updatedAt": "2026-12-02T01:15:25.724640+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-01T08:30:00+01:00",
-      "end": "2026-12-01T11:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Puchar Davisa - mecz finałowy",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T10:00:00+01:00",
-      "end": "2026-12-01T11:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T10:00:00+01:00",
-      "end": "2026-12-01T11:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup: Ruka Men",
-      "channel": "Eurosport 1",
-      "description": "Finnland ist die zweite Station für die Skispringer in diesem Winter. Vor einem Jahr spielte das Wetter in Ruka nicht mit, der Wettbewerb musste im zweiten Durchgang abgebrochen werden. Davon profitierte der Slowene Anze Lanisek, der nach dem ersten ",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T11:00:00+01:00",
-      "end": "2026-12-01T12:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T11:00:00+01:00",
-      "end": "2026-12-01T12:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup: Ruka Men",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T11:55:00+01:00",
-      "end": "2026-12-01T14:05:00+01:00",
-      "sport": "pilka",
-      "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Avia Świdnik - Górnik Zabrze",
-      "channel": "TVP Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T14:30:00+01:00",
-      "end": "2026-12-01T16:30:00+01:00",
-      "sport": "pilka",
-      "name": "Koszykówka mężczyzn: Eliminacje mistrzostw świata - mecz: Niemcy - Polska",
-      "channel": "TVP Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T17:00:00+01:00",
-      "end": "2026-12-01T18:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T17:55:00+01:00",
-      "end": "2026-12-01T20:40:00+01:00",
-      "sport": "pilka",
-      "name": "Piłka nożna kobiet: Eliminacje mistrzostw świata - mecz barażowy: Polska - Irlandia",
-      "channel": "TVP Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T18:00:00+01:00",
-      "end": "2026-12-01T19:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T23:00:00+01:00",
-      "end": "2026-12-02T01:00:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz grupy B: Polska - Portugalia",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-01T23:25:00+01:00",
       "end": "2026-12-02T01:30:00+01:00",
@@ -121,26 +11,6 @@
       "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Avia Świdnik - Górnik Zabrze",
       "channel": "TVP Sport",
       "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T23:30:00+01:00",
-      "end": "2026-12-02T00:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-01T23:30:00+01:00",
-      "end": "2026-12-02T00:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup: Ruka Men",
-      "channel": "Eurosport 1",
-      "description": "Finnland ist die zweite Station für die Skispringer in diesem Winter. Vor einem Jahr spielte das Wetter in Ruka nicht mit, der Wettbewerb musste im zweiten Durchgang abgebrochen werden. Davon profitierte der Slowene Anze Lanisek, der nach dem ersten ",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -176,7 +46,7 @@
     },
     {
       "start": "2026-12-02T01:30:00+01:00",
-      "end": "2026-12-02T03:35:00+01:00",
+      "end": "2026-12-02T03:05:00+01:00",
       "sport": "pilka",
       "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: KS Polonia Środa Wielkopolska - Sokół Kleczew",
       "channel": "TVP Sport",
@@ -185,8 +55,8 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-02T06:00:00+01:00",
-      "end": "2026-12-02T07:00:00+01:00",
+      "start": "2026-12-02T06:10:00+01:00",
+      "end": "2026-12-02T07:10:00+01:00",
       "sport": "lekkoatletyka",
       "name": "Biathlon: Zawody Pucharu Świata w Kontiolahti - pojedyncza sztafeta mieszana",
       "channel": "TVP Sport",
@@ -276,7 +146,7 @@
     },
     {
       "start": "2026-12-02T11:55:00+01:00",
-      "end": "2026-12-02T14:05:00+01:00",
+      "end": "2026-12-02T14:00:00+01:00",
       "sport": "pilka",
       "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Siarka Tarnobrzeg - Stal Rzeszów",
       "channel": "TVP Sport",
@@ -286,7 +156,7 @@
     },
     {
       "start": "2026-12-02T12:00:00+01:00",
-      "end": "2026-12-02T13:00:00+01:00",
+      "end": "2026-12-02T14:00:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
       "channel": "Eurosport 2",
@@ -336,7 +206,7 @@
     },
     {
       "start": "2026-12-02T20:00:00+01:00",
-      "end": "2026-12-02T21:00:00+01:00",
+      "end": "2026-12-02T22:00:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
       "channel": "Eurosport 2",
@@ -366,10 +236,30 @@
     },
     {
       "start": "2026-12-02T23:00:00+01:00",
+      "end": "2026-12-03T01:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz grupy B: Macedonia Północna - Polska",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-02T23:00:00+01:00",
       "end": "2026-12-03T00:00:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
       "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-03T01:00:00+01:00",
+      "end": "2026-12-03T07:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz grupy B: Polska - Ukraina",
+      "channel": "Polsat Sport",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
@@ -385,8 +275,8 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-03T02:05:00+01:00",
-      "end": "2026-12-03T04:10:00+01:00",
+      "start": "2026-12-03T01:45:00+01:00",
+      "end": "2026-12-03T03:30:00+01:00",
       "sport": "pilka",
       "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Siarka Tarnobrzeg - Stal Rzeszów",
       "channel": "TVP Sport",
@@ -435,7 +325,7 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-03T07:45:00+01:00",
+      "start": "2026-12-03T08:00:00+01:00",
       "end": "2026-12-03T09:50:00+01:00",
       "sport": "pilka",
       "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: GKS Tychy - Chrobry Głogów",
@@ -496,7 +386,7 @@
     },
     {
       "start": "2026-12-03T14:00:00+01:00",
-      "end": "2026-12-03T15:00:00+01:00",
+      "end": "2026-12-03T16:00:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
       "channel": "Eurosport 2",
@@ -555,11 +445,31 @@
       "verifiedLive": false
     },
     {
+      "start": "2026-12-03T23:00:00+01:00",
+      "end": "2026-12-04T01:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz grupy B: Polska - Bułgaria",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
       "start": "2026-12-03T23:15:00+01:00",
-      "end": "2026-12-04T01:20:00+01:00",
+      "end": "2026-12-04T01:10:00+01:00",
       "sport": "pilka",
       "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Górnik Łęczna - Wisła Płock",
       "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-04T01:00:00+01:00",
+      "end": "2026-12-04T07:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz 1/8 finału: Polska - Łotwa",
+      "channel": "Polsat Sport",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
@@ -777,6 +687,16 @@
     {
       "start": "2026-12-05T01:00:00+01:00",
       "end": "2026-12-05T06:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz ćwierćfinałowy: Polska - Niemcy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T01:00:00+01:00",
+      "end": "2026-12-05T06:00:00+01:00",
       "sport": "tenis",
       "name": "Golf: Australian Open - 3. dzień",
       "channel": "Polsat Sport",
@@ -820,6 +740,336 @@
       "sport": "tenis",
       "name": "Tenis: Turniej WTA Finals w Indian Wells - mecz finałowy gry pojedynczej: Elina Switolina - Mirra Andriejewa",
       "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T07:30:00+01:00",
+      "end": "2026-12-05T08:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T09:10:00+01:00",
+      "end": "2026-12-05T13:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Ćennaj - mecz finałowy gry pojedynczej: Janice Tjen - Magda Linette",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T10:30:00+01:00",
+      "end": "2026-12-05T11:50:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T11:00:00+01:00",
+      "end": "2026-12-05T11:45:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T11:50:00+01:00",
+      "end": "2026-12-05T12:10:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T12:25:00+01:00",
+      "end": "2026-12-05T12:45:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T12:45:00+01:00",
+      "end": "2026-12-05T14:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T12:55:00+01:00",
+      "end": "2026-12-05T14:25:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T13:00:00+01:00",
+      "end": "2026-12-05T16:40:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Wuhan - mecz finałowy gry pojedynczej: Maja Chwalińska - Sonay Kartal",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T14:15:00+01:00",
+      "end": "2026-12-05T14:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T14:30:00+01:00",
+      "end": "2026-12-05T15:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T14:45:00+01:00",
+      "end": "2026-12-05T15:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T15:15:00+01:00",
+      "end": "2026-12-05T16:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T15:30:00+01:00",
+      "end": "2026-12-05T16:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T15:40:00+01:00",
+      "end": "2026-12-05T15:55:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
+      "channel": "TVP 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T15:55:00+01:00",
+      "end": "2026-12-05T17:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - 1. seria",
+      "channel": "TVP 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T16:00:00+01:00",
+      "end": "2026-12-05T17:45:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T16:05:00+01:00",
+      "end": "2026-12-05T18:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Men's: Wisla",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T16:40:00+01:00",
+      "end": "2026-12-05T19:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Wuhan - mecz 2. rundy gry pojedynczej: Magdalena Fręch - Iga Świątek",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T17:05:00+01:00",
+      "end": "2026-12-05T17:55:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - 2. seria",
+      "channel": "TVP 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T17:45:00+01:00",
+      "end": "2026-12-05T18:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T17:55:00+01:00",
+      "end": "2026-12-05T18:40:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
+      "channel": "TVP 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T19:00:00+01:00",
+      "end": "2026-12-05T21:50:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Wuhan - mecz półfinałowy gry pojedynczej: Iga Świątek - Maja Chwalińska",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T21:50:00+01:00",
+      "end": "2026-12-06T00:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Ningbo - mecz finałowy gry pojedynczej: Jelena Rybakina - Leylah Fernandez",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T23:00:00+01:00",
+      "end": "2026-12-06T00:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-06T00:00:00+01:00",
+      "end": "2026-12-06T02:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Pekinie - mecz finałowy gry pojedynczej: Zheng Qinwen - Mirra Andriejewa",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-06T00:30:00+01:00",
+      "end": "2026-12-06T01:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-06T01:50:00+01:00",
+      "end": "2026-12-06T03:40:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-06T03:00:00+01:00",
+      "end": "2026-12-06T04:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-06T05:00:00+01:00",
+      "end": "2026-12-06T05:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-06T05:30:00+01:00",
+      "end": "2026-12-06T06:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-06T06:00:00+01:00",
+      "end": "2026-12-06T09:25:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Sao Paulo - mecz finałowy gry pojedynczej: Kaitlin Quevedo - Nadia Podoroska",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-06T06:30:00+01:00",
+      "end": "2026-12-06T07:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false

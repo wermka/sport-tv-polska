@@ -1,54 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:33:52.639309+01:00",
+  "updatedAt": "2026-12-02T01:15:44.790874+01:00",
   "source": "Upcoming Polish tennis fixtures from API; TV channel requires Teleman LIVE",
-  "events": [
-    {
-      "start": "2026-12-01T11:30:00+01:00",
-      "displayUntil": "2026-12-01T15:30:00+01:00",
-      "endConfirmedByEpg": false,
-      "sport": "tenis",
-      "name": "Weronika Falkowska – Rositsa Dencheva",
-      "tournament": "Angers",
-      "matchId": "226052",
-      "matchScheduledStart": "2026-12-01T11:30:00+01:00",
-      "matchScheduled": true,
-      "timeType": "match_planned",
-      "channel": null,
-      "verifiedLive": false,
-      "sourceUrl": "https://api.livetennisapi.com/",
-      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
-    },
-    {
-      "start": "2026-12-01T11:30:00+01:00",
-      "displayUntil": "2026-12-01T15:30:00+01:00",
-      "endConfirmedByEpg": false,
-      "sport": "tenis",
-      "name": "Giles Hussey – Wojciech Marek",
-      "tournament": "Soma Bay",
-      "matchId": "227111",
-      "matchScheduledStart": "2026-12-01T11:30:00+01:00",
-      "matchScheduled": true,
-      "timeType": "match_planned",
-      "channel": null,
-      "verifiedLive": false,
-      "sourceUrl": "https://api.livetennisapi.com/",
-      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
-    },
-    {
-      "start": "2026-12-01T13:00:00+01:00",
-      "displayUntil": "2026-12-01T17:00:00+01:00",
-      "endConfirmedByEpg": false,
-      "sport": "tenis",
-      "name": "Kacper Szymkowiak – Leo Borg",
-      "tournament": "Soma Bay",
-      "matchId": "227113",
-      "matchScheduledStart": "2026-12-01T13:00:00+01:00",
-      "matchScheduled": true,
-      "timeType": "match_planned",
-      "channel": null,
-      "verifiedLive": false,
-      "sourceUrl": "https://api.livetennisapi.com/",
-      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
-    }
-  ]
+  "events": []
 }
