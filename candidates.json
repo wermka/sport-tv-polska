@@ -1,99 +1,9 @@
 {
-  "updatedAt": "2026-12-03T10:07:27.805574+01:00",
+  "updatedAt": "2026-12-03T20:30:44.655434+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-03T09:50:00+01:00",
-      "end": "2026-12-03T11:55:00+01:00",
-      "sport": "pilka",
-      "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Odra Opole - Ruch Chorzów",
-      "channel": "TVP Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-03T11:55:00+01:00",
-      "end": "2026-12-03T13:55:00+01:00",
-      "sport": "pilka",
-      "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Górnik Łęczna - Wisła Płock",
-      "channel": "TVP Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-03T12:00:00+01:00",
-      "end": "2026-12-03T13:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-03T12:00:00+01:00",
-      "end": "2026-12-03T13:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup: Ruka Men",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-03T13:00:00+01:00",
-      "end": "2026-12-03T14:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-03T14:00:00+01:00",
-      "end": "2026-12-03T15:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-03T16:30:00+01:00",
-      "end": "2026-12-03T16:55:00+01:00",
-      "sport": "pilka",
-      "name": "Piłka nożna: STS Puchar Polski - studio",
-      "channel": "TVP Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-03T17:45:00+01:00",
-      "end": "2026-12-03T18:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Ruce",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-03T19:30:00+01:00",
-      "end": "2026-12-03T20:00:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Mistrzostwa świata - Polska 2027 - studio",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-03T20:00:00+01:00",
       "end": "2026-12-03T21:00:00+01:00",
@@ -165,8 +75,8 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-04T06:00:00+01:00",
-      "end": "2026-12-04T08:05:00+01:00",
+      "start": "2026-12-04T06:15:00+01:00",
+      "end": "2026-12-04T08:10:00+01:00",
       "sport": "pilka",
       "name": "Koszykówka mężczyzn: Eliminacje mistrzostw świata - mecz: Niemcy - Polska",
       "channel": "TVP Sport",
@@ -235,7 +145,7 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-04T13:50:00+01:00",
+      "start": "2026-12-04T13:45:00+01:00",
       "end": "2026-12-04T14:10:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
@@ -465,8 +375,8 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-05T10:30:00+01:00",
-      "end": "2026-12-05T11:50:00+01:00",
+      "start": "2026-12-05T10:25:00+01:00",
+      "end": "2026-12-05T11:45:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje",
       "channel": "TVP Sport",
@@ -485,11 +395,21 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-05T11:50:00+01:00",
+      "start": "2026-12-05T11:45:00+01:00",
       "end": "2026-12-05T12:10:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
       "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T12:15:00+01:00",
+      "end": "2026-12-05T12:45:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle - studio",
+      "channel": "Eurosport 1",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
@@ -565,21 +485,21 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-05T15:40:00+01:00",
+      "start": "2026-12-05T15:20:00+01:00",
       "end": "2026-12-05T15:55:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
-      "channel": "TVP 1",
+      "channel": "TVP 2",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
     },
     {
       "start": "2026-12-05T15:55:00+01:00",
-      "end": "2026-12-05T17:00:00+01:00",
+      "end": "2026-12-05T18:15:00+01:00",
       "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - 1. seria",
-      "channel": "TVP 1",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "TVP 2",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
@@ -615,16 +535,6 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-05T17:05:00+01:00",
-      "end": "2026-12-05T17:55:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - 2. seria",
-      "channel": "TVP 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
       "start": "2026-12-05T17:45:00+01:00",
       "end": "2026-12-05T18:00:00+01:00",
       "sport": "skoki",
@@ -635,10 +545,20 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-05T17:55:00+01:00",
-      "end": "2026-12-05T18:40:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
+      "start": "2026-12-05T17:50:00+01:00",
+      "end": "2026-12-05T18:50:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna kobiet: Eliminacje mistrzostw świata - 1. połowa rewanżowego meczu barażowego meczu: Irlandia - Polska",
+      "channel": "TVP 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-05T19:00:00+01:00",
+      "end": "2026-12-05T19:55:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna kobiet: Eliminacje mistrzostw świata - 2. połowa rewanżowego meczu barażowego meczu: Irlandia - Polska",
       "channel": "TVP 1",
       "description": "",
       "epgSaysLive": false,
@@ -705,8 +625,8 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-06T01:50:00+01:00",
-      "end": "2026-12-06T03:40:00+01:00",
+      "start": "2026-12-06T01:30:00+01:00",
+      "end": "2026-12-06T03:05:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
       "channel": "TVP Sport",
@@ -785,7 +705,7 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-06T09:10:00+01:00",
+      "start": "2026-12-06T09:20:00+01:00",
       "end": "2026-12-06T11:20:00+01:00",
       "sport": "pilka",
       "name": "Piłka nożna kobiet: Eliminacje mistrzostw świata - rewanżowy mecz barażowy: Irlandia - Polska",
@@ -1025,8 +945,8 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-07T00:15:00+01:00",
-      "end": "2026-12-07T02:10:00+01:00",
+      "start": "2026-12-07T00:10:00+01:00",
+      "end": "2026-12-07T01:50:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
       "channel": "TVP Sport",
@@ -1060,6 +980,16 @@
       "sport": "skoki",
       "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Men's: Wisla",
       "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T01:00:00+01:00",
+      "end": "2026-12-07T06:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
+      "channel": "Polsat Sport",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
@@ -1099,6 +1029,226 @@
       "end": "2026-12-07T07:40:00+01:00",
       "sport": "tenis",
       "name": "Tenis: Turniej WTA w Bad Homburg - mecz finałowy gry pojedynczej: Karolína Muchová - Naomi Osaka",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T07:40:00+01:00",
+      "end": "2026-12-07T10:10:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Berlinie - mecz finałowy gry pojedynczej: Jessica Pegula - Linda Nosková",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T08:30:00+01:00",
+      "end": "2026-12-07T10:00:00+01:00",
+      "sport": "lekkoatletyka",
+      "name": "Lekkoatletyka: Maraton w Walencji",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T10:10:00+01:00",
+      "end": "2026-12-07T12:45:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Londynie - mecz finałowy gry pojedynczej: Donna Vekić - Emma Raducanu",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T10:35:00+01:00",
+      "end": "2026-12-07T12:25:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T12:45:00+01:00",
+      "end": "2026-12-07T16:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Strasburgu - mecz finałowy gry pojedynczej: Victoria Mboko - Emma Navarro",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T14:00:00+01:00",
+      "end": "2026-12-07T15:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T14:00:00+01:00",
+      "end": "2026-12-07T15:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Women: Wisla",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T15:00:00+01:00",
+      "end": "2026-12-07T16:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T15:00:00+01:00",
+      "end": "2026-12-07T16:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Men's: Wisla",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T16:00:00+01:00",
+      "end": "2026-12-07T17:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T16:00:00+01:00",
+      "end": "2026-12-07T19:45:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Rzymie - mecz finałowy gry pojedynczej: Coco Gauff - Elina Switolina",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T17:00:00+01:00",
+      "end": "2026-12-07T18:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T19:45:00+01:00",
+      "end": "2026-12-07T20:20:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T19:45:00+01:00",
+      "end": "2026-12-07T22:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Madrycie - mecz finałowy gry pojedynczej: Mirra Andriejewa - Marta Kostiuk",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T22:00:00+01:00",
+      "end": "2026-12-08T00:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Stuttgarcie - mecz finałowy gry pojedynczej: Jelena Rybakina - Karolína Muchová",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T22:00:00+01:00",
+      "end": "2026-12-07T23:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Women: Wisla",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T22:15:00+01:00",
+      "end": "2026-12-07T23:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T23:00:00+01:00",
+      "end": "2026-12-08T00:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-07T23:00:00+01:00",
+      "end": "2026-12-08T00:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Men's: Wisla",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-08T00:30:00+01:00",
+      "end": "2026-12-08T03:10:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Linzu - mecz finałowy gry pojedynczej: Mirra Andriejewa - Anastazja Potapowa",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-08T03:30:00+01:00",
+      "end": "2026-12-08T05:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-08T06:00:00+01:00",
+      "end": "2026-12-08T08:15:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Charlestonie - mecz finałowy gry pojedynczej: Jessica Pegula - Julija Starodubcewa",
       "channel": "CANAL+ Sport 2",
       "description": "",
       "epgSaysLive": false,

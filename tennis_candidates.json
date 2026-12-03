@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-03T10:07:27.754087+01:00",
+  "updatedAt": "2026-12-03T20:30:44.593397+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
   "matches": [
     {
-      "id": 228096,
-      "start": "2026-12-03T11:00:00+01:00",
+      "id": 228555,
+      "start": "2026-12-04T20:00:00+01:00",
       "sport": "tenis",
-      "name": "Veronika Podrez – Weronika Falkowska",
+      "name": "Teodora Kostovic – Weronika Falkowska",
       "tournament": "Angers",
       "tour": "challenger",
       "tier": "wta_125",
