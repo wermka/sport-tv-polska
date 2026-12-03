@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T23:00:24.079778+01:00",
+  "updatedAt": "2026-12-03T10:09:09.316045+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
     {
-      "dateLabel": "czwartek, 3 grudnia",
+      "dateLabel": "dziś, 3 grudnia",
       "timeLabel": "20:00",
       "channel": "Polsat Sport 1",
       "title": "Siatkówka mężczyzn: Mistrzostwa świata - Polska 2027 losowanie",
@@ -46,7 +46,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "piątek, 4 grudnia",
