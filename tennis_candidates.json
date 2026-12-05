@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:31:25.056126+01:00",
+  "updatedAt": "2026-12-05T21:50:59.817071+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
   "matches": [
@@ -9,6 +9,20 @@
       "sport": "tenis",
       "name": "Filip Peliwo – Ali Habib",
       "tournament": "Nonthaburi 3",
+      "tour": "challenger",
+      "tier": null,
+      "doubles": false,
+      "status": "upcoming",
+      "channel": null,
+      "broadcastVerified": false,
+      "polishParticipantConfirmedByApi": true
+    },
+    {
+      "id": 229182,
+      "start": "2026-12-06T10:00:00+01:00",
+      "sport": "tenis",
+      "name": "John Hallquist Lithen – Filip Pieczonka",
+      "tournament": "Copenhagen (Denmark) - Qualification",
       "tour": "challenger",
       "tier": null,
       "doubles": false,
