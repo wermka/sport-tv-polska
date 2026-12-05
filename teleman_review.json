@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T20:54:44.441750+01:00",
+  "updatedAt": "2026-12-05T13:33:21.083481+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
     {
-      "dateLabel": "sobota, 5 grudnia",
+      "dateLabel": "dziś, 5 grudnia",
       "timeLabel": "12:45",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
@@ -13,10 +13,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 5 grudnia",
+      "dateLabel": "dziś, 5 grudnia",
       "timeLabel": "12:55",
       "channel": "TVP Sport",
       "title": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
@@ -24,10 +24,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 5 grudnia",
+      "dateLabel": "dziś, 5 grudnia",
       "timeLabel": "15:55",
       "channel": "TVP 2",
       "title": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
@@ -35,10 +35,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 5 grudnia",
+      "dateLabel": "dziś, 5 grudnia",
       "timeLabel": "16:00",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
@@ -46,10 +46,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 5 grudnia",
+      "dateLabel": "dziś, 5 grudnia",
       "timeLabel": "17:50",
       "channel": "TVP 1",
       "title": "Piłka nożna kobiet: Eliminacje mistrzostw świata 1. połowa rewanżowego meczu barażowego meczu: Irlandia - Polska",
@@ -57,10 +57,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "national_team_named",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
-      "dateLabel": "sobota, 5 grudnia",
+      "dateLabel": "dziś, 5 grudnia",
       "timeLabel": "19:00",
       "channel": "TVP 1",
       "title": "Piłka nożna kobiet: Eliminacje mistrzostw świata 2. połowa rewanżowego meczu barażowego meczu: Irlandia - Polska",
@@ -68,7 +68,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "national_team_named",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "niedziela, 6 grudnia",
@@ -79,7 +79,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "niedziela, 6 grudnia",
@@ -90,7 +90,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
     },
     {
       "dateLabel": "niedziela, 6 grudnia",
@@ -101,7 +101,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
     },
     {
       "dateLabel": "niedziela, 6 grudnia",
@@ -112,7 +112,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "niedziela, 6 grudnia",
@@ -123,7 +123,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "niedziela, 6 grudnia",
@@ -134,7 +134,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     }
   ]
 }

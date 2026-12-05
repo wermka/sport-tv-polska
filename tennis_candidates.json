@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-04T20:53:03.335142+01:00",
+  "updatedAt": "2026-12-05T13:33:02.503881+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
-  "matches": [
-    {
-      "id": 228555,
-      "start": "2026-12-04T21:20:00+01:00",
-      "sport": "tenis",
-      "name": "Teodora Kostovic – Weronika Falkowska",
-      "tournament": "Angers",
-      "tour": "challenger",
-      "tier": "wta_125",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    }
-  ]
+  "matches": []
 }
