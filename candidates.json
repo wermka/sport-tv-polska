@@ -1,119 +1,9 @@
 {
-  "updatedAt": "2026-12-06T16:35:03.667567+01:00",
+  "updatedAt": "2026-12-06T21:53:02.416277+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-06T14:15:00+01:00",
-      "end": "2026-12-06T17:15:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej WTA w Monterrey - mecz finałowy gry pojedynczej: Diane Parry - Elise Mertens",
-      "channel": "CANAL+ Sport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-06T15:35:00+01:00",
-      "end": "2026-12-06T16:40:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - 1. seria",
-      "channel": "TVP 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-06T15:35:00+01:00",
-      "end": "2026-12-06T17:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Men's: Wisla",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-06T15:40:00+01:00",
-      "end": "2026-12-06T17:25:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-06T16:45:00+01:00",
-      "end": "2026-12-06T17:40:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - 2. seria",
-      "channel": "TVP 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-06T17:15:00+01:00",
-      "end": "2026-12-06T19:15:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej WTA w Cincinnati - mecz finałowy gry pojedynczej: Coco Gauff - Jessica Pegula",
-      "channel": "CANAL+ Sport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-06T17:25:00+01:00",
-      "end": "2026-12-06T18:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-06T19:15:00+01:00",
-      "end": "2026-12-06T21:30:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej WTA w Toronto - mecz finałowy gry pojedynczej: Iga Świątek - Jelena Rybakina",
-      "channel": "CANAL+ Sport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-06T19:30:00+01:00",
-      "end": "2026-12-06T20:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-06T19:30:00+01:00",
-      "end": "2026-12-06T20:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Men's: Wisla",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-06T20:15:00+01:00",
-      "end": "2026-12-06T21:35:00+01:00",
-      "sport": "lekkoatletyka",
-      "name": "Biathlon: Zawody Pucharu Świata w Hochfilzen - sztafeta mężczyzn",
-      "channel": "TVP Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-06T21:30:00+01:00",
       "end": "2026-12-06T23:00:00+01:00",
@@ -960,6 +850,196 @@
       "sport": "lekkoatletyka",
       "name": "Biathlon: Zawody Pucharu Świata w Hochfilzen - sztafeta mężczyzn",
       "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T07:00:00+01:00",
+      "end": "2026-12-10T08:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T08:15:00+01:00",
+      "end": "2026-12-10T11:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Wuhan - mecz półfinałowy gry pojedynczej: Iga Świątek - Maja Chwalińska",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T08:30:00+01:00",
+      "end": "2026-12-10T10:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T08:30:00+01:00",
+      "end": "2026-12-10T11:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T11:00:00+01:00",
+      "end": "2026-12-10T13:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej WTA w Ningbo - mecz finałowy gry pojedynczej: Jelena Rybakina - Leylah Fernandez",
+      "channel": "CANAL+ Sport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T11:30:00+01:00",
+      "end": "2026-12-10T12:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T11:30:00+01:00",
+      "end": "2026-12-10T12:10:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna: STS Puchar Polski - losowanie",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T12:10:00+01:00",
+      "end": "2026-12-10T14:10:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Górnik Zabrze - Avia Świdnik",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T14:00:00+01:00",
+      "end": "2026-12-10T16:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T14:00:00+01:00",
+      "end": "2026-12-10T15:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T16:30:00+01:00",
+      "end": "2026-12-10T17:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T17:30:00+01:00",
+      "end": "2026-12-10T19:00:00+01:00",
+      "sport": "lekkoatletyka",
+      "name": "Lekkoatletyka: Maraton w Walencji",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T18:00:00+01:00",
+      "end": "2026-12-10T19:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Men's: Wisla",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T22:00:00+01:00",
+      "end": "2026-12-10T23:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-10T23:00:00+01:00",
+      "end": "2026-12-11T01:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-11T01:30:00+01:00",
+      "end": "2026-12-11T02:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-11T03:30:00+01:00",
+      "end": "2026-12-11T05:00:00+01:00",
+      "sport": "lekkoatletyka",
+      "name": "Lekkoatletyka: Maraton w Walencji",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-11T06:00:00+01:00",
+      "end": "2026-12-11T07:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-11T06:00:00+01:00",
+      "end": "2026-12-11T08:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
+      "channel": "Polsat Sport",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false

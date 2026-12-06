@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-06T16:35:03.620088+01:00",
+  "updatedAt": "2026-12-06T21:53:02.359621+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
   "matches": [
     {
-      "id": 229371,
-      "start": "2026-12-06T16:45:00+01:00",
+      "id": 229361,
+      "start": "2026-12-07T00:00:00+01:00",
       "sport": "tenis",
-      "name": "S Mert Ozdemir – Filip Pieczonka",
-      "tournament": "Copenhagen (Denmark) - Qualification",
+      "name": "Filip Peliwo – Baoluo Zheng",
+      "tournament": "Nonthaburi 3",
       "tour": "challenger",
       "tier": "challenger_50",
       "doubles": false,
@@ -18,11 +18,11 @@
       "polishParticipantConfirmedByApi": true
     },
     {
-      "id": 229361,
-      "start": "2026-12-07T00:00:00+01:00",
+      "id": 229411,
+      "start": "2026-12-07T13:00:00+01:00",
       "sport": "tenis",
-      "name": "Filip Peliwo – Baoluo Zheng",
-      "tournament": "Nonthaburi 3",
+      "name": "Joshua Sheehy – Filip Pieczonka",
+      "tournament": "Copenhagen (Denmark) - Qualification",
       "tour": "challenger",
       "tier": "challenger_50",
       "doubles": false,

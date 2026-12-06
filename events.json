@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-06T16:37:57.521824+01:00",
+  "updatedAt": "2026-12-06T21:54:36.199445+01:00",
   "source": "Upcoming Polish tennis fixtures from API; TV channel requires Teleman LIVE",
   "events": [
-    {
-      "start": "2026-12-06T16:45:00+01:00",
-      "displayUntil": "2026-12-06T20:45:00+01:00",
-      "endConfirmedByEpg": false,
-      "sport": "tenis",
-      "name": "S Mert Ozdemir – Filip Pieczonka",
-      "tournament": "Copenhagen (Denmark) - Qualification",
-      "matchId": "229371",
-      "matchScheduledStart": "2026-12-06T16:45:00+01:00",
-      "matchScheduled": true,
-      "timeType": "match_planned",
-      "channel": null,
-      "verifiedLive": false,
-      "sourceUrl": "https://api.livetennisapi.com/",
-      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
-    },
     {
       "start": "2026-12-07T00:00:00+01:00",
       "displayUntil": "2026-12-07T04:00:00+01:00",
@@ -27,6 +11,22 @@
       "tournament": "Nonthaburi 3",
       "matchId": "229361",
       "matchScheduledStart": "2026-12-07T00:00:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    },
+    {
+      "start": "2026-12-07T13:00:00+01:00",
+      "displayUntil": "2026-12-07T17:00:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Joshua Sheehy – Filip Pieczonka",
+      "tournament": "Copenhagen (Denmark) - Qualification",
+      "matchId": "229411",
+      "matchScheduledStart": "2026-12-07T13:00:00+01:00",
       "matchScheduled": true,
       "timeType": "match_planned",
       "channel": null,

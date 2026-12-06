@@ -1,31 +1,9 @@
 {
-  "updatedAt": "2026-12-06T16:37:57.492253+01:00",
+  "updatedAt": "2026-12-06T21:54:36.131016+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
-    {
-      "dateLabel": "dziś, 6 grudnia",
-      "timeLabel": "15:40",
-      "channel": "Eurosport 1",
-      "title": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
-      "sport": "skoki",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_participant_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "dziś, 6 grudnia",
-      "timeLabel": "16:45",
-      "channel": "TVP 1",
-      "title": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle 2. seria",
-      "sport": "skoki",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_participant_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
     {
       "dateLabel": "środa, 9 grudnia",
       "timeLabel": "14:00",
@@ -35,7 +13,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "środa, 9 grudnia",
@@ -46,10 +24,21 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
     },
     {
       "dateLabel": "czwartek, 10 grudnia",
+      "timeLabel": "14:00",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+    },
+    {
+      "dateLabel": "piątek, 11 grudnia",
       "timeLabel": "14:00",
       "channel": "Polsat Sport 2",
       "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
@@ -61,9 +50,42 @@
     },
     {
       "dateLabel": "piątek, 11 grudnia",
-      "timeLabel": "14:00",
-      "channel": "Polsat Sport 2",
-      "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
+      "timeLabel": "16:10",
+      "channel": "TVN",
+      "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt 1. seria konkursu drużynowego",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "piątek, 11 grudnia",
+      "timeLabel": "16:10",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt konkurs drużynowy",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "piątek, 11 grudnia",
+      "timeLabel": "17:20",
+      "channel": "TVN",
+      "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt 2. seria konkursu drużynowego",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "piątek, 11 grudnia",
+      "timeLabel": "18:00",
+      "channel": "Polsat Sport 1",
+      "title": "Tenis: Lotto Tenis Show",
       "sport": "tenis",
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
