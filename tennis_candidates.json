@@ -1,28 +1,14 @@
 {
-  "updatedAt": "2026-12-06T21:53:02.359621+01:00",
+  "updatedAt": "2026-12-07T15:07:56.255934+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
   "matches": [
     {
-      "id": 229361,
-      "start": "2026-12-07T00:00:00+01:00",
+      "id": 230076,
+      "start": "2026-12-08T07:00:00+01:00",
       "sport": "tenis",
-      "name": "Filip Peliwo – Baoluo Zheng",
+      "name": "Filip Peliwo – Pawit Sornlaksup",
       "tournament": "Nonthaburi 3",
-      "tour": "challenger",
-      "tier": "challenger_50",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    },
-    {
-      "id": 229411,
-      "start": "2026-12-07T13:00:00+01:00",
-      "sport": "tenis",
-      "name": "Joshua Sheehy – Filip Pieczonka",
-      "tournament": "Copenhagen (Denmark) - Qualification",
       "tour": "challenger",
       "tier": "challenger_50",
       "doubles": false,
