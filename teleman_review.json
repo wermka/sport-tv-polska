@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:52:07.851683+01:00",
+  "updatedAt": "2026-12-08T20:35:05.727665+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
@@ -14,17 +14,6 @@
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "środa, 9 grudnia",
-      "timeLabel": "19:30",
-      "channel": "Polsat Sport 3",
-      "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "czwartek, 10 grudnia",
@@ -57,7 +46,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "piątek, 11 grudnia",
@@ -68,7 +57,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "piątek, 11 grudnia",
@@ -97,6 +86,17 @@
       "timeLabel": "10:00",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt kwalifikacje",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "sobota, 12 grudnia",
+      "timeLabel": "13:00",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
       "sport": "skoki",
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
