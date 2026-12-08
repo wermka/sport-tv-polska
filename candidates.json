@@ -1,125 +1,15 @@
 {
-  "updatedAt": "2026-12-08T07:06:02.643392+01:00",
+  "updatedAt": "2026-12-08T16:51:49.696009+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-08T06:00:00+01:00",
-      "end": "2026-12-08T08:15:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej WTA w Charlestonie - mecz finałowy gry pojedynczej: Jessica Pegula - Julija Starodubcewa",
-      "channel": "CANAL+ Sport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-08T07:00:00+01:00",
-      "end": "2026-12-08T08:30:00+01:00",
-      "sport": "lekkoatletyka",
-      "name": "Lekkoatletyka: Maraton w Walencji",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-08T08:15:00+01:00",
-      "end": "2026-12-08T11:30:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej WTA w Miami - mecz finałowy gry pojedynczej: Aryna Sabalenka - Coco Gauff",
-      "channel": "CANAL+ Sport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-08T08:30:00+01:00",
-      "end": "2026-12-08T10:00:00+01:00",
-      "sport": "lekkoatletyka",
-      "name": "Lekkoatletyka: Maraton w Walencji",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-08T11:30:00+01:00",
-      "end": "2026-12-08T15:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej WTA w Indian Wells - mecz finałowy gry pojedynczej: Aryna Sabalenka - Jelena Rybakina",
-      "channel": "CANAL+ Sport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-08T13:00:00+01:00",
-      "end": "2026-12-08T15:00:00+01:00",
-      "sport": "tenis",
-      "name": "Golf: Australian Open - 4. dzień",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-08T14:00:00+01:00",
-      "end": "2026-12-08T15:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-08T14:00:00+01:00",
-      "end": "2026-12-08T15:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Women: Wisla",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-08T14:25:00+01:00",
-      "end": "2026-12-08T16:30:00+01:00",
-      "sport": "pilka",
-      "name": "Piłka nożna kobiet: Eliminacje mistrzostw świata - rewanżowy mecz barażowy: Irlandia - Polska",
-      "channel": "TVP Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-08T15:00:00+01:00",
-      "end": "2026-12-08T16:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-08T15:00:00+01:00",
       "end": "2026-12-08T18:10:00+01:00",
       "sport": "tenis",
       "name": "Tenis: Turniej WTA w Meridzie - mecz finałowy gry pojedynczej: Cristina Bucsa - Magdalena Fręch",
       "channel": "CANAL+ Sport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-08T15:00:00+01:00",
-      "end": "2026-12-08T16:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping World Cup Men's: Wisla",
-      "channel": "Eurosport 1",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false

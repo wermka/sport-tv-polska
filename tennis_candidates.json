@@ -1,28 +1,14 @@
 {
-  "updatedAt": "2026-12-08T07:06:02.579539+01:00",
+  "updatedAt": "2026-12-08T16:51:49.645010+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
   "matches": [
     {
-      "id": 230076,
-      "start": "2026-12-08T07:35:00+01:00",
+      "id": 230639,
+      "start": "2026-12-10T04:00:00+01:00",
       "sport": "tenis",
-      "name": "Filip Peliwo – Pawit Sornlaksup",
+      "name": "Filip Peliwo – Marat Sharipov",
       "tournament": "Nonthaburi 3",
-      "tour": "challenger",
-      "tier": "challenger_50",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    },
-    {
-      "id": 230195,
-      "start": "2026-12-08T11:30:00+01:00",
-      "sport": "tenis",
-      "name": "Jacopo Vasamì – Filip Pieczonka",
-      "tournament": "Copenhagen (Denmark)",
       "tour": "challenger",
       "tier": "challenger_50",
       "doubles": false,
