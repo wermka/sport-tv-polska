@@ -1,59 +1,9 @@
 {
-  "updatedAt": "2026-12-09T16:25:18.574774+01:00",
+  "updatedAt": "2026-12-09T21:45:20.499485+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-09T14:00:00+01:00",
-      "end": "2026-12-09T16:30:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-09T14:55:00+01:00",
-      "end": "2026-12-09T17:00:00+01:00",
-      "sport": "pilka",
-      "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Górnik Zabrze - Avia Świdnik",
-      "channel": "TVP Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-09T16:00:00+01:00",
-      "end": "2026-12-09T20:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej WTA w Ćennaj - mecz finałowy gry pojedynczej: Janice Tjen - Magda Linette",
-      "channel": "CANAL+ Sport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-09T16:30:00+01:00",
-      "end": "2026-12-09T17:10:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-09T19:30:00+01:00",
-      "end": "2026-12-09T22:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-09T20:00:00+01:00",
       "end": "2026-12-09T23:40:00+01:00",
@@ -175,8 +125,8 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-10T06:25:00+01:00",
-      "end": "2026-12-10T07:50:00+01:00",
+      "start": "2026-12-10T06:20:00+01:00",
+      "end": "2026-12-10T07:45:00+01:00",
       "sport": "lekkoatletyka",
       "name": "Biathlon: Zawody Pucharu Świata w Hochfilzen - sztafeta mężczyzn",
       "channel": "TVP Sport",
@@ -266,7 +216,7 @@
     },
     {
       "start": "2026-12-10T12:10:00+01:00",
-      "end": "2026-12-10T14:10:00+01:00",
+      "end": "2026-12-10T13:55:00+01:00",
       "sport": "pilka",
       "name": "Piłka nożna: STS Puchar Polski - mecz 1/8 finału: Górnik Zabrze - Avia Świdnik",
       "channel": "TVP Sport",
@@ -395,8 +345,8 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-11T07:45:00+01:00",
-      "end": "2026-12-11T09:50:00+01:00",
+      "start": "2026-12-11T07:40:00+01:00",
+      "end": "2026-12-11T09:45:00+01:00",
       "sport": "pilka",
       "name": "Piłka nożna kobiet: Eliminacje mistrzostw świata - rewanżowy mecz barażowy: Irlandia - Polska",
       "channel": "TVP Sport",
@@ -850,6 +800,196 @@
       "sport": "tenis",
       "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
       "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T07:00:00+01:00",
+      "end": "2026-12-13T07:45:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T07:45:00+01:00",
+      "end": "2026-12-13T08:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T08:30:00+01:00",
+      "end": "2026-12-13T11:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T11:30:00+01:00",
+      "end": "2026-12-13T13:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T13:00:00+01:00",
+      "end": "2026-12-13T14:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T14:30:00+01:00",
+      "end": "2026-12-13T15:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T15:30:00+01:00",
+      "end": "2026-12-13T17:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T15:30:00+01:00",
+      "end": "2026-12-13T17:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping Men's World Cup: Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T16:00:00+01:00",
+      "end": "2026-12-13T17:00:00+01:00",
+      "sport": "lekkoatletyka",
+      "name": "Lekkoatletyka: Mistrzostwa Europy w biegach przełajowych - Belgrad 2026",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T17:00:00+01:00",
+      "end": "2026-12-13T19:50:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii - mecz finałowy gry pojedynczej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T17:15:00+01:00",
+      "end": "2026-12-13T17:45:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T21:00:00+01:00",
+      "end": "2026-12-13T22:00:00+01:00",
+      "sport": "tenis",
+      "name": "8 wspaniałych",
+      "channel": "CANAL+ Sport 2",
+      "description": "W kobiecym tenisie sezon 2025 zwieńczył turniej WTA Finals w Rijadzie z udziałem ośmiu zawodniczek. Każdy odcinek tej serii będzie poświęcony innej z nich. Zobaczymy, z jakimi wyzwaniami się mierzą.",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T22:00:00+01:00",
+      "end": "2026-12-13T23:00:00+01:00",
+      "sport": "tenis",
+      "name": "8 wspaniałych",
+      "channel": "CANAL+ Sport 2",
+      "description": "W kobiecym tenisie sezon 2025 zwieńczył turniej WTA Finals w Rijadzie z udziałem ośmiu zawodniczek. Każdy odcinek tej serii będzie poświęcony innej z nich. Zobaczymy, z jakimi wyzwaniami się mierzą.",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T23:15:00+01:00",
+      "end": "2026-12-14T00:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-13T23:15:00+01:00",
+      "end": "2026-12-14T00:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping Men's World Cup: Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-14T00:00:00+01:00",
+      "end": "2026-12-14T01:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-14T03:00:00+01:00",
+      "end": "2026-12-14T04:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-14T05:00:00+01:00",
+      "end": "2026-12-14T06:00:00+01:00",
+      "sport": "tenis",
+      "name": "ATP Finals",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-14T06:00:00+01:00",
+      "end": "2026-12-14T07:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 2",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
