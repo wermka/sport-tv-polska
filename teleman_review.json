@@ -1,66 +1,11 @@
 {
-  "updatedAt": "2026-12-11T10:14:59.800420+01:00",
+  "updatedAt": "2026-12-12T00:20:18.205428+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
     {
-      "dateLabel": "dziś, 11 grudnia",
-      "timeLabel": "14:00",
-      "channel": "Polsat Sport 2",
-      "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "dziś, 11 grudnia",
-      "timeLabel": "16:10",
-      "channel": "TVN",
-      "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt 1. seria konkursu drużynowego",
-      "sport": "skoki",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_participant_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "dziś, 11 grudnia",
-      "timeLabel": "16:10",
-      "channel": "Eurosport 1",
-      "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt konkurs drużynowy",
-      "sport": "skoki",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_participant_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "dziś, 11 grudnia",
-      "timeLabel": "17:20",
-      "channel": "TVN",
-      "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt 2. seria konkursu drużynowego",
-      "sport": "skoki",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_participant_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
-    },
-    {
-      "dateLabel": "dziś, 11 grudnia",
-      "timeLabel": "18:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: Lotto Tenis Show mecz gry pojedynczej: Maja Chwalińska - Linda Nosková",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
-    },
-    {
-      "dateLabel": "sobota, 12 grudnia",
+      "dateLabel": "dziś, 12 grudnia",
       "timeLabel": "10:00",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt kwalifikacje",
@@ -68,10 +13,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 12 grudnia",
+      "dateLabel": "dziś, 12 grudnia",
       "timeLabel": "13:00",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
@@ -79,10 +24,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
-      "dateLabel": "sobota, 12 grudnia",
+      "dateLabel": "dziś, 12 grudnia",
       "timeLabel": "15:40",
       "channel": "TVN",
       "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt 1. seria",
@@ -90,10 +35,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
-      "dateLabel": "sobota, 12 grudnia",
+      "dateLabel": "dziś, 12 grudnia",
       "timeLabel": "15:40",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
@@ -101,11 +46,77 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
-      "dateLabel": "sobota, 12 grudnia",
+      "dateLabel": "dziś, 12 grudnia",
       "timeLabel": "16:50",
+      "channel": "TVN",
+      "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt 2. seria",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+    },
+    {
+      "dateLabel": "dziś, 12 grudnia",
+      "timeLabel": "19:00",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii mecz półfinałowy gry pojedynczej",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+    },
+    {
+      "dateLabel": "dziś, 12 grudnia",
+      "timeLabel": "20:30",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii mecz półfinałowy gry pojedynczej",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+    },
+    {
+      "dateLabel": "niedziela, 13 grudnia",
+      "timeLabel": "12:50",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+    },
+    {
+      "dateLabel": "niedziela, 13 grudnia",
+      "timeLabel": "15:30",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+    },
+    {
+      "dateLabel": "niedziela, 13 grudnia",
+      "timeLabel": "15:35",
+      "channel": "TVN",
+      "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt 1. seria",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+    },
+    {
+      "dateLabel": "niedziela, 13 grudnia",
+      "timeLabel": "16:45",
       "channel": "TVN",
       "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt 2. seria",
       "sport": "skoki",
@@ -115,21 +126,10 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
     },
     {
-      "dateLabel": "sobota, 12 grudnia",
-      "timeLabel": "19:00",
+      "dateLabel": "niedziela, 13 grudnia",
+      "timeLabel": "17:00",
       "channel": "Polsat Sport 2",
-      "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii mecz półfinałowy gry pojedynczej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
-    },
-    {
-      "dateLabel": "sobota, 12 grudnia",
-      "timeLabel": "20:30",
-      "channel": "Polsat Sport 2",
-      "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii mecz półfinałowy gry pojedynczej",
+      "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii mecz finałowy gry pojedynczej",
       "sport": "tenis",
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",

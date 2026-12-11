@@ -1,169 +1,9 @@
 {
-  "updatedAt": "2026-12-11T10:14:40.901056+01:00",
+  "updatedAt": "2026-12-12T00:19:59.374545+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-11T08:30:00+01:00",
-      "end": "2026-12-11T11:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T09:50:00+01:00",
-      "end": "2026-12-11T10:25:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T14:00:00+01:00",
-      "end": "2026-12-11T16:30:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T14:00:00+01:00",
-      "end": "2026-12-11T14:45:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T14:45:00+01:00",
-      "end": "2026-12-11T15:40:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Wiśle",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T15:40:00+01:00",
-      "end": "2026-12-11T16:10:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T15:55:00+01:00",
-      "end": "2026-12-11T17:55:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping Men's World Cup: Titisee-Neustadt",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T16:00:00+01:00",
-      "end": "2026-12-11T19:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T16:10:00+01:00",
-      "end": "2026-12-11T17:55:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - konkurs drużynowy",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T17:30:00+01:00",
-      "end": "2026-12-11T18:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Lotto Tenis Show - studio",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T17:55:00+01:00",
-      "end": "2026-12-11T18:45:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T18:00:00+01:00",
-      "end": "2026-12-11T21:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Lotto Tenis Show - mecz gry pojedynczej: Maja Chwalińska - Linda Nosková",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T19:30:00+01:00",
-      "end": "2026-12-11T22:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T19:45:00+01:00",
-      "end": "2026-12-11T20:20:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - konkurs drużynowy",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T21:00:00+01:00",
-      "end": "2026-12-11T22:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Lotto Tenis Show - studio",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-11T22:15:00+01:00",
-      "end": "2026-12-12T00:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - konkurs drużynowy",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-11T23:00:00+01:00",
       "end": "2026-12-12T01:00:00+01:00",
@@ -425,6 +265,16 @@
       "verifiedLive": false
     },
     {
+      "start": "2026-12-12T22:20:00+01:00",
+      "end": "2026-12-12T23:50:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Lotto Tenis Show - mecz gry pojedynczej: Maja Chwalińska - Linda Nosková",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
       "start": "2026-12-13T00:00:00+01:00",
       "end": "2026-12-13T01:30:00+01:00",
       "sport": "skoki",
@@ -516,7 +366,7 @@
     },
     {
       "start": "2026-12-13T11:30:00+01:00",
-      "end": "2026-12-13T13:00:00+01:00",
+      "end": "2026-12-13T12:50:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
@@ -526,16 +376,6 @@
     },
     {
       "start": "2026-12-13T12:50:00+01:00",
-      "end": "2026-12-13T14:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-13T13:00:00+01:00",
       "end": "2026-12-13T14:30:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
@@ -737,6 +577,126 @@
     {
       "start": "2026-12-15T01:30:00+01:00",
       "end": "2026-12-15T03:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-15T07:00:00+01:00",
+      "end": "2026-12-15T08:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-15T09:00:00+01:00",
+      "end": "2026-12-15T10:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-15T11:30:00+01:00",
+      "end": "2026-12-15T13:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-15T17:15:00+01:00",
+      "end": "2026-12-15T17:50:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-15T20:00:00+01:00",
+      "end": "2026-12-15T21:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T00:00:00+01:00",
+      "end": "2026-12-16T01:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T00:00:00+01:00",
+      "end": "2026-12-16T01:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping Men's World Cup: Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T01:30:00+01:00",
+      "end": "2026-12-16T03:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T03:00:00+01:00",
+      "end": "2026-12-16T04:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T04:00:00+01:00",
+      "end": "2026-12-16T05:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T05:00:00+01:00",
+      "end": "2026-12-16T06:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T06:00:00+01:00",
+      "end": "2026-12-16T07:00:00+01:00",
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
