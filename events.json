@@ -1,22 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:32:09.012271+01:00",
+  "updatedAt": "2026-12-11T10:14:59.840550+01:00",
   "source": "Upcoming Polish tennis fixtures from API; TV channel requires Teleman LIVE",
-  "events": [
-    {
-      "start": "2026-12-11T06:30:00+01:00",
-      "displayUntil": "2026-12-11T10:30:00+01:00",
-      "endConfirmedByEpg": false,
-      "sport": "tenis",
-      "name": "Filip Peliwo – Max Purcell",
-      "tournament": "Nonthaburi 3",
-      "matchId": "231330",
-      "matchScheduledStart": "2026-12-11T06:30:00+01:00",
-      "matchScheduled": true,
-      "timeType": "match_planned",
-      "channel": null,
-      "verifiedLive": false,
-      "sourceUrl": "https://api.livetennisapi.com/",
-      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
-    }
-  ]
+  "events": []
 }
