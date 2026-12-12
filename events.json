@@ -1,5 +1,54 @@
 {
-  "updatedAt": "2026-12-12T10:34:44.528691+01:00",
+  "updatedAt": "2026-12-12T23:01:44.256076+01:00",
   "source": "Upcoming Polish tennis fixtures from API; TV channel requires Teleman LIVE",
-  "events": []
+  "events": [
+    {
+      "start": "2026-12-13T08:00:00+01:00",
+      "displayUntil": "2026-12-13T12:00:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Filip Peliwo – Tri Srisen",
+      "tournament": "Nonthaburi 4",
+      "matchId": "231828",
+      "matchScheduledStart": "2026-12-13T08:00:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    },
+    {
+      "start": "2026-12-14T10:00:00+01:00",
+      "displayUntil": "2026-12-14T14:00:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Greet Minnen – Gina Feistel",
+      "tournament": "Limoges",
+      "matchId": "231884",
+      "matchScheduledStart": "2026-12-14T10:00:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    },
+    {
+      "start": "2026-12-14T10:00:00+01:00",
+      "displayUntil": "2026-12-14T14:00:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Ekaterina Alexandrova – Weronika Falkowska",
+      "tournament": "Limoges",
+      "matchId": "231878",
+      "matchScheduledStart": "2026-12-14T10:00:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    }
+  ]
 }

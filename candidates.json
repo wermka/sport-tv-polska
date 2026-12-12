@@ -1,169 +1,9 @@
 {
-  "updatedAt": "2026-12-12T10:34:27.334045+01:00",
+  "updatedAt": "2026-12-12T23:00:08.762876+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-12T08:30:00+01:00",
-      "end": "2026-12-12T11:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T10:00:00+01:00",
-      "end": "2026-12-12T11:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - kwalifikacje",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T11:00:00+01:00",
-      "end": "2026-12-12T11:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T11:30:00+01:00",
-      "end": "2026-12-12T12:40:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - konkurs drużynowy",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T12:40:00+01:00",
-      "end": "2026-12-12T13:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T13:00:00+01:00",
-      "end": "2026-12-12T14:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T14:00:00+01:00",
-      "end": "2026-12-12T14:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping Men's World Cup: Titisee-Neustadt",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T14:30:00+01:00",
-      "end": "2026-12-12T14:40:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T14:40:00+01:00",
-      "end": "2026-12-12T15:10:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - kwalifikacje",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T15:10:00+01:00",
-      "end": "2026-12-12T15:40:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T15:30:00+01:00",
-      "end": "2026-12-12T17:25:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping Men's World Cup: Titisee-Neustadt",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T15:40:00+01:00",
-      "end": "2026-12-12T17:25:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T17:25:00+01:00",
-      "end": "2026-12-12T18:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T19:00:00+01:00",
-      "end": "2026-12-12T20:30:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii - mecz półfinałowy gry pojedynczej",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T19:00:00+01:00",
-      "end": "2026-12-12T20:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-12T20:30:00+01:00",
-      "end": "2026-12-12T23:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii - mecz półfinałowy gry pojedynczej",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-12T22:20:00+01:00",
       "end": "2026-12-12T23:50:00+01:00",
@@ -180,7 +20,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -200,7 +40,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 2",
-      "description": "",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -220,7 +60,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 2",
-      "description": "",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -250,7 +90,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -270,7 +110,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -310,7 +150,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -356,7 +196,7 @@
     },
     {
       "start": "2026-12-13T21:00:00+01:00",
-      "end": "2026-12-13T22:00:00+01:00",
+      "end": "2026-12-13T22:05:00+01:00",
       "sport": "tenis",
       "name": "8 wspaniałych",
       "channel": "CANAL+ Sport 2",
@@ -365,7 +205,7 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-13T22:00:00+01:00",
+      "start": "2026-12-13T22:05:00+01:00",
       "end": "2026-12-13T23:00:00+01:00",
       "sport": "tenis",
       "name": "8 wspaniałych",
@@ -380,7 +220,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -400,7 +240,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 2",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -420,7 +260,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -440,7 +280,17 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 2",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-14T08:05:00+01:00",
+      "end": "2026-12-14T08:35:00+01:00",
+      "sport": "tenis",
+      "name": "8 wspaniałych",
+      "channel": "CANAL+ Sport 2",
+      "description": "W kobiecym tenisie sezon 2025 zwieńczył turniej WTA Finals w Rijadzie z udziałem ośmiu zawodniczek. Każdy odcinek tej serii będzie poświęcony innej z nich. Zobaczymy, z jakimi wyzwaniami się mierzą.",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -450,7 +300,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -460,7 +310,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 2",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -470,7 +320,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 2",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -480,7 +330,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -490,7 +340,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -500,7 +350,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 2",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -510,7 +360,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -530,7 +380,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 2",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -540,7 +390,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -560,7 +410,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -570,7 +420,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 2",
-      "description": "",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -580,7 +430,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 2",
-      "description": "",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -590,7 +440,7 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
-      "description": "",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -600,7 +450,147 @@
       "sport": "skoki",
       "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
       "channel": "Eurosport 1",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T08:00:00+01:00",
+      "end": "2026-12-16T09:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 2",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T09:00:00+01:00",
+      "end": "2026-12-16T10:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 2",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T10:00:00+01:00",
+      "end": "2026-12-16T11:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
       "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T10:00:00+01:00",
+      "end": "2026-12-16T11:00:00+01:00",
+      "sport": "skoki",
+      "name": "Weltcup FIS Ski Jumping Women's World Cup: Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T11:00:00+01:00",
+      "end": "2026-12-16T12:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T11:00:00+01:00",
+      "end": "2026-12-16T12:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping Men's World Cup: Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T12:00:00+01:00",
+      "end": "2026-12-16T13:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T12:00:00+01:00",
+      "end": "2026-12-16T13:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping Men's World Cup: Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T16:00:00+01:00",
+      "end": "2026-12-16T17:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 2",
+      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T17:00:00+01:00",
+      "end": "2026-12-16T17:50:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 2",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T19:45:00+01:00",
+      "end": "2026-12-16T20:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-16T23:00:00+01:00",
+      "end": "2026-12-17T01:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz półfinałowy: Słowenia - Polska",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-17T05:00:00+01:00",
+      "end": "2026-12-17T06:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-17T06:00:00+01:00",
+      "end": "2026-12-17T07:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
+      "channel": "Eurosport 1",
+      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
       "epgSaysLive": false,
       "verifiedLive": false
     }

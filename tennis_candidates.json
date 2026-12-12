@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-12T10:34:27.289967+01:00",
+  "updatedAt": "2026-12-12T23:00:08.689097+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
-  "matches": []
+  "matches": [
+    {
+      "id": 231828,
+      "start": "2026-12-13T08:00:00+01:00",
+      "sport": "tenis",
+      "name": "Filip Peliwo – Tri Srisen",
+      "tournament": "Nonthaburi 4",
+      "tour": "challenger",
+      "tier": null,
+      "doubles": false,
+      "status": "upcoming",
+      "channel": null,
+      "broadcastVerified": false,
+      "polishParticipantConfirmedByApi": true
+    },
+    {
+      "id": 231884,
+      "start": "2026-12-14T10:00:00+01:00",
+      "sport": "tenis",
+      "name": "Greet Minnen – Gina Feistel",
+      "tournament": "Limoges",
+      "tour": "challenger",
+      "tier": null,
+      "doubles": false,
+      "status": "upcoming",
+      "channel": null,
+      "broadcastVerified": false,
+      "polishParticipantConfirmedByApi": true
+    },
+    {
+      "id": 231878,
+      "start": "2026-12-14T10:00:00+01:00",
+      "sport": "tenis",
+      "name": "Ekaterina Alexandrova – Weronika Falkowska",
+      "tournament": "Limoges",
+      "tour": "challenger",
+      "tier": null,
+      "doubles": false,
+      "status": "upcoming",
+      "channel": null,
+      "broadcastVerified": false,
+      "polishParticipantConfirmedByApi": true
+    }
+  ]
 }
