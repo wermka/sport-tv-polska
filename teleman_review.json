@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T23:01:44.207702+01:00",
+  "updatedAt": "2026-12-13T08:35:24.931056+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
     {
-      "dateLabel": "niedziela, 13 grudnia",
+      "dateLabel": "dziś, 13 grudnia",
       "timeLabel": "12:50",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
@@ -13,10 +13,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "niedziela, 13 grudnia",
+      "dateLabel": "dziś, 13 grudnia",
       "timeLabel": "15:30",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
@@ -27,7 +27,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
-      "dateLabel": "niedziela, 13 grudnia",
+      "dateLabel": "dziś, 13 grudnia",
       "timeLabel": "15:35",
       "channel": "TVN",
       "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt 1. seria",
@@ -38,7 +38,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
-      "dateLabel": "niedziela, 13 grudnia",
+      "dateLabel": "dziś, 13 grudnia",
       "timeLabel": "16:45",
       "channel": "TVN",
       "title": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt 2. seria",
@@ -46,10 +46,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
-      "dateLabel": "niedziela, 13 grudnia",
+      "dateLabel": "dziś, 13 grudnia",
       "timeLabel": "17:00",
       "channel": "Polsat Sport 2",
       "title": "Tenis: Turniej Next Gen ATP Finals w Reggio Calabrii mecz finałowy gry pojedynczej",
@@ -57,7 +57,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     }
   ]
 }
