@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T02:26:27.013949+01:00",
+  "updatedAt": "2026-12-15T14:56:22.211651+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
   "matches": [
     {
       "id": 231878,
-      "start": "2026-12-15T16:00:00+01:00",
+      "start": "2026-12-15T17:15:00+01:00",
       "sport": "tenis",
       "name": "Ekaterina Alexandrova – Weronika Falkowska",
       "tournament": "Limoges",
@@ -19,7 +19,7 @@
     },
     {
       "id": 231884,
-      "start": "2026-12-15T19:00:00+01:00",
+      "start": "2026-12-15T20:00:00+01:00",
       "sport": "tenis",
       "name": "Greet Minnen – Gina Feistel",
       "tournament": "Limoges",
