@@ -1,35 +1,6 @@
 {
-  "updatedAt": "2026-12-15T14:56:22.211651+01:00",
+  "updatedAt": "2026-12-16T03:14:57.582011+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
-  "matches": [
-    {
-      "id": 231878,
-      "start": "2026-12-15T17:15:00+01:00",
-      "sport": "tenis",
-      "name": "Ekaterina Alexandrova – Weronika Falkowska",
-      "tournament": "Limoges",
-      "tour": "challenger",
-      "tier": "wta_125",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    },
-    {
-      "id": 231884,
-      "start": "2026-12-15T20:00:00+01:00",
-      "sport": "tenis",
-      "name": "Greet Minnen – Gina Feistel",
-      "tournament": "Limoges",
-      "tour": "challenger",
-      "tier": "wta_125",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    }
-  ]
+  "matches": []
 }
