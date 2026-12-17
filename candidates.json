@@ -1,59 +1,9 @@
 {
-  "updatedAt": "2026-12-17T01:05:04.326521+01:00",
+  "updatedAt": "2026-12-17T13:54:37.516336+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-17T05:00:00+01:00",
-      "end": "2026-12-17T06:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-17T06:00:00+01:00",
-      "end": "2026-12-17T07:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
-      "channel": "Eurosport 1",
-      "description": "Siódma odsłona rywalizacji indywidualnej w Pucharze Świata 2026/2027. Tym razem areną zawodów będzie Hochfirstschanze. Niemieccy skoczkowie spróbują przed własną publicznością zrehabilitować się za słabe występy na starcie sezonu. W Lillehammer najle",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-17T07:00:00+01:00",
-      "end": "2026-12-17T08:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Titisee-Neustadt",
-      "channel": "Eurosport 1",
-      "description": "Zawody w Titisee-Neustadt wróciły do kalendarza Pucharu Świata po dwuletniej przerwie. W poprzednich konkursach na Hochfirstschanze, w 2024 roku, brylował Pius Paschke, który dwukrotnie był najlepszy. W tym roku powtórzenie tego rezultatu przez Niemc",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-17T08:00:00+01:00",
-      "end": "2026-12-17T09:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-17T12:30:00+01:00",
-      "end": "2026-12-17T13:20:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Titisee-Neustadt",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-17T21:45:00+01:00",
       "end": "2026-12-17T23:00:00+01:00",
