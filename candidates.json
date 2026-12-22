@@ -1,39 +1,9 @@
 {
-  "updatedAt": "2026-12-21T20:55:41.533738+01:00",
+  "updatedAt": "2026-12-22T10:29:30.858051+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-22T01:00:00+01:00",
-      "end": "2026-12-22T07:00:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz grupy B: Macedonia Północna - Polska",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-22T02:15:00+01:00",
-      "end": "2026-12-22T03:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Engelbergu",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-22T03:00:00+01:00",
-      "end": "2026-12-22T04:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Zawody Pucharu Świata w Engelbergu",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-22T19:15:00+01:00",
       "end": "2026-12-22T20:00:00+01:00",
