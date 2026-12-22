@@ -1,29 +1,9 @@
 {
-  "updatedAt": "2026-12-22T14:53:47.245836+01:00",
+  "updatedAt": "2026-12-22T23:24:32.814113+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-22T19:15:00+01:00",
-      "end": "2026-12-22T20:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Engelbergu",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-22T19:15:00+01:00",
-      "end": "2026-12-22T20:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Weltcup FIS Ski Jumping Men's World Cup: Engelberg",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-23T01:00:00+01:00",
       "end": "2026-12-23T07:00:00+01:00",
@@ -295,8 +275,8 @@
       "verifiedLive": false
     },
     {
-      "start": "2026-12-24T20:30:00+01:00",
-      "end": "2026-12-24T22:15:00+01:00",
+      "start": "2026-12-24T20:35:00+01:00",
+      "end": "2026-12-24T22:20:00+01:00",
       "sport": "skoki",
       "name": "Zimowe Igrzyska Olimpijskie Mediolan-Cortina 2026: Skoki narciarskie - konkurs na skoczni normalnej",
       "channel": "TVP Sport",
@@ -379,6 +359,16 @@
       "end": "2026-12-25T08:00:00+01:00",
       "sport": "tenis",
       "name": "Tenis: Turniej The Six - mecz ćwierćfinałowy gry pojedynczej: Aryna Sabalenka - Naomi Osaka",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-25T07:00:00+01:00",
+      "end": "2026-12-25T09:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz półfinałowy: Słowenia - Polska",
       "channel": "Polsat Sport",
       "description": "",
       "epgSaysLive": false,
@@ -470,6 +460,16 @@
       "sport": "tenis",
       "name": "Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa",
       "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-25T13:00:00+01:00",
+      "end": "2026-12-25T15:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
+      "channel": "Polsat Sport",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
@@ -576,7 +576,7 @@
     },
     {
       "start": "2026-12-25T20:55:00+01:00",
-      "end": "2026-12-25T22:45:00+01:00",
+      "end": "2026-12-25T22:55:00+01:00",
       "sport": "pilka",
       "name": "Piłka nożna: Liga Narodów - mecz: Polska - Rumunia",
       "channel": "TVP Sport",
@@ -655,6 +655,16 @@
       "verifiedLive": false
     },
     {
+      "start": "2026-12-26T01:30:00+01:00",
+      "end": "2026-12-26T07:00:00+01:00",
+      "sport": "tenis",
+      "name": "ATP Masters",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
       "start": "2026-12-26T03:30:00+01:00",
       "end": "2026-12-26T06:00:00+01:00",
       "sport": "tenis",
@@ -669,6 +679,256 @@
       "end": "2026-12-26T08:00:00+01:00",
       "sport": "tenis",
       "name": "Tenis: Turniej The Six - mecz półfinałowy gry pojedynczej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T07:00:00+01:00",
+      "end": "2026-12-26T09:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Montrealu - mecz 1. rundy gry pojedynczej: Hubert Hurkacz - Marcos Giron",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T08:00:00+01:00",
+      "end": "2026-12-26T09:30:00+01:00",
+      "sport": "tenis",
+      "name": "Wimbledon film",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T08:30:00+01:00",
+      "end": "2026-12-26T10:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w 's-Hertogenbosch - mecz finałowy: Kamil Majchrzak - Alex De Minaur",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T09:00:00+01:00",
+      "end": "2026-12-26T11:40:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T09:00:00+01:00",
+      "end": "2026-12-26T11:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Wimbledon - mecz 1. rundy gry pojedynczej: Iga Świątek - Taylor Townsend",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T10:30:00+01:00",
+      "end": "2026-12-26T12:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej The Six - mecz półfinałowy gry pojedynczej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T11:00:00+01:00",
+      "end": "2026-12-26T13:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Wimbledon - mecz 2. rundy gry pojedynczej: Karolina Pliskova - Iga Świątek",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T11:00:00+01:00",
+      "end": "2026-12-26T13:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP Finals w Turynie - mecz finałowy: Alexander Zverev - Carlos Alcaraz",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T11:40:00+01:00",
+      "end": "2026-12-26T13:40:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Liga Narodów - mecz ćwierćfinałowy: Polska - Ukraina",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T12:00:00+01:00",
+      "end": "2026-12-26T14:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej mężczyzn: Flavio Cobolli - Alexander Zverev",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T13:00:00+01:00",
+      "end": "2026-12-26T15:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Wimbledon - mecz 3. rundy gry pojedynczej: Alexandra Eala - Iga Świątek",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T13:00:00+01:00",
+      "end": "2026-12-26T15:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej The Six - mecz półfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T13:40:00+01:00",
+      "end": "2026-12-26T15:10:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Liga Narodów - mecz półfinałowy: Słowenia - Polska",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T15:00:00+01:00",
+      "end": "2026-12-26T17:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Wimbledon - mecz finałowy gry pojedynczej kobiet: Karolína Muchová - Linda Nosková",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T17:00:00+01:00",
+      "end": "2026-12-26T19:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Wimbledon - mecz finałowy gry pojedynczej mężczyzn: Jannik Sinner - Alexander Zverev",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T17:00:00+01:00",
+      "end": "2026-12-26T18:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej mężczyzn: Flavio Cobolli - Alexander Zverev",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T17:30:00+01:00",
+      "end": "2026-12-26T19:55:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej The Six - mecz półfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T17:50:00+01:00",
+      "end": "2026-12-26T20:40:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Liga Narodów - mecz finałowy: Polska - USA",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T22:35:00+01:00",
+      "end": "2026-12-27T07:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-26T23:00:00+01:00",
+      "end": "2026-12-27T01:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej The Six - mecz półfinałowy gry pojedynczej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-27T00:00:00+01:00",
+      "end": "2026-12-27T01:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Engelbergu",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-27T00:00:00+01:00",
+      "end": "2026-12-27T01:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Weltcup FIS Ski Jumping Men's World Cup: Engelberg",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-27T01:00:00+01:00",
+      "end": "2026-12-27T03:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej The Six - mecz półfinałowy gry pojedynczej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-27T04:00:00+01:00",
+      "end": "2026-12-27T05:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Engelbergu",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-27T06:00:00+01:00",
+      "end": "2026-12-27T08:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej The Six - mecz finałowy gry pojedynczej",
       "channel": "Polsat Sport",
       "description": "",
       "epgSaysLive": false,
