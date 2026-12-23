@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:24:50.609996+01:00",
+  "updatedAt": "2026-12-23T11:49:08.281179+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
@@ -58,6 +58,17 @@
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
       "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+    },
+    {
+      "dateLabel": "poniedziałek, 28 grudnia",
+      "timeLabel": "9:00",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie trening",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "poniedziałek, 28 grudnia",
