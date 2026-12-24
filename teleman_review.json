@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:44:23.237900+01:00",
+  "updatedAt": "2026-12-24T23:56:12.499146+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
@@ -123,7 +123,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "wtorek, 29 grudnia",
@@ -152,6 +152,17 @@
       "timeLabel": "14:00",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "czwartek, 31 grudnia",
+      "timeLabel": "16:30",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen kwalifikacje",
       "sport": "skoki",
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",

@@ -1,5 +1,23 @@
 {
-  "updatedAt": "2026-12-24T14:44:23.270852+01:00",
+  "updatedAt": "2026-12-24T23:56:12.538328+01:00",
   "source": "Upcoming Polish tennis fixtures from API; TV channel requires Teleman LIVE",
-  "events": []
+  "events": [
+    {
+      "start": "2026-12-25T10:30:00+01:00",
+      "displayUntil": "2026-12-25T14:30:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Jasmine Paolini – Iga Swiatek",
+      "tournament": "The Six",
+      "matchId": "234879",
+      "matchScheduledStart": "2026-12-25T10:30:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": "Polsat Sport 1",
+      "verifiedLive": true,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1",
+      "verification": "API fixture time + independently verified Teleman LIVE broadcast",
+      "tvStart": "2026-12-25T10:30:00+01:00"
+    }
+  ]
 }
