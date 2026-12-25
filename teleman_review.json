@@ -1,31 +1,9 @@
 {
-  "updatedAt": "2026-12-25T07:55:31.349465+01:00",
+  "updatedAt": "2026-12-25T14:38:50.166337+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
-    {
-      "dateLabel": "dziś, 25 grudnia",
-      "timeLabel": "6:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: Turniej The Six mecz ćwierćfinałowy gry pojedynczej: Aryna Sabalenka - Naomi Osaka",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "dziś, 25 grudnia",
-      "timeLabel": "10:30",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: Turniej The Six mecz ćwierćfinałowy gry pojedynczej: Iga Świątek - Jasmine Paolini",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
     {
       "dateLabel": "sobota, 26 grudnia",
       "timeLabel": "6:00",

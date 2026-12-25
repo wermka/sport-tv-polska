@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-25T06:54:01.060696+00:00",
+  "updatedAt": "2026-12-25T13:37:20.067106+00:00",
   "source": "Tennis API x XMLTV",
   "warning": "Potential matches only; do not publish to events.json automatically.",
-  "matches": [
-    {
-      "matchId": 234879,
-      "name": "Jasmine Paolini – Iga Swiatek",
-      "scheduledStart": "2026-12-25T10:30:00+01:00",
-      "tournament": "The Six",
-      "channel": "Polsat Sport",
-      "epgTitle": "Tenis: Turniej The Six - mecz ćwierćfinałowy gry pojedynczej: Iga Świątek - Jasmine Paolini",
-      "epgStart": "2026-12-25T10:30:00+01:00",
-      "epgEnd": "2026-12-25T12:30:00+01:00",
-      "broadcastVerified": false,
-      "verifiedLive": false,
-      "reason": "Both player surnames present in EPG and times overlap; manual/independent confirmation still required"
-    }
-  ]
+  "matches": []
 }
