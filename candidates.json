@@ -1,59 +1,9 @@
 {
-  "updatedAt": "2026-12-24T23:54:27.716684+01:00",
+  "updatedAt": "2026-12-25T07:53:55.968372+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-24T22:30:00+01:00",
-      "end": "2026-12-25T01:30:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-24T23:00:00+01:00",
-      "end": "2026-12-25T00:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T01:00:00+01:00",
-      "end": "2026-12-25T07:00:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Liga Narodów - mecz finałowy: Polska - USA",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T01:30:00+01:00",
-      "end": "2026-12-25T04:00:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka kobiet: Mistrzostwa Europy 2026 - mecz ćwierćfinałowy: Polska - Holandia",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T04:00:00+01:00",
-      "end": "2026-12-25T06:00:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz ćwierćfinałowy: Polska - Niemcy",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-25T06:00:00+01:00",
       "end": "2026-12-25T08:00:00+01:00",
