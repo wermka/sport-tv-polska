@@ -1,99 +1,9 @@
 {
-  "updatedAt": "2026-12-25T14:37:15.385611+01:00",
+  "updatedAt": "2026-12-25T21:49:38.334840+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-25T13:00:00+01:00",
-      "end": "2026-12-25T15:00:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T13:30:00+01:00",
-      "end": "2026-12-25T15:30:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej The Six - mecz ćwierćfinałowy gry pojedynczej: Aryna Sabalenka - Naomi Osaka",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T13:30:00+01:00",
-      "end": "2026-12-25T15:30:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz półfinałowy: Słowenia - Polska",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T14:00:00+01:00",
-      "end": "2026-12-25T15:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej ATP w Madrycie - mecz finałowy gry pojedynczej: Jannik Sinner - Alexander Zverev",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T15:00:00+01:00",
-      "end": "2026-12-25T17:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej ATP w Rzymie - mecz finałowy gry pojedynczej: Jannik Sinner - Casper Ruud",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T15:30:00+01:00",
-      "end": "2026-12-25T17:30:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej The Six - mecz ćwierćfinałowy gry pojedynczej: Iga Świątek - Jasmine Paolini",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T17:30:00+01:00",
-      "end": "2026-12-25T20:30:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz ćwierćfinałowy: Polska - Niemcy",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T17:30:00+01:00",
-      "end": "2026-12-25T19:30:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej The Six - mecz ćwierćfinałowy gry pojedynczej: Iga Świątek - Jasmine Paolini",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-25T19:00:00+01:00",
-      "end": "2026-12-25T21:30:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Liga Narodów - mecz finałowy: Polska - USA",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-25T20:30:00+01:00",
       "end": "2026-12-25T23:00:00+01:00",
@@ -1019,6 +929,276 @@
       "end": "2026-12-29T08:30:00+01:00",
       "sport": "siatkowka",
       "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz ćwierćfinałowy: Polska - Niemcy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T08:30:00+01:00",
+      "end": "2026-12-29T12:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T08:30:00+01:00",
+      "end": "2026-12-29T09:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T08:30:00+01:00",
+      "end": "2026-12-29T09:15:00+01:00",
+      "sport": "skoki",
+      "name": "Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Women's Oberstdorf",
+      "channel": "Eurosport 1",
+      "description": "In diesem Winter feierten die Damen ihre Vierschanzentournee-Premiere. Oberstdorf war wie bei den Herren die erste Station. Die ÖSV-Damen gingen dort wohl mit geringen Erwartungen an den Start: Bei der Generalprobe in Engelberg flogen Hannah Wiegele ",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T09:00:00+01:00",
+      "end": "2026-12-29T11:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T09:45:00+01:00",
+      "end": "2026-12-29T11:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T10:00:00+01:00",
+      "end": "2026-12-29T12:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Montrealu - mecz 1. rundy gry pojedynczej: Hubert Hurkacz - Marcos Giron",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T12:00:00+01:00",
+      "end": "2026-12-29T14:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Szanghaju - mecz 2. rundy gry pojedynczej: Novak Djoković - Hubert Hurkacz",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T14:00:00+01:00",
+      "end": "2026-12-29T15:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Madrycie - mecz finałowy gry pojedynczej: Jannik Sinner - Alexander Zverev",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T14:15:00+01:00",
+      "end": "2026-12-29T15:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T14:15:00+01:00",
+      "end": "2026-12-29T15:00:00+01:00",
+      "sport": "skoki",
+      "name": "Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Women's Oberstdorf",
+      "channel": "Eurosport 1",
+      "description": "In diesem Winter feierten die Damen ihre Vierschanzentournee-Premiere. Oberstdorf war wie bei den Herren die erste Station. Die ÖSV-Damen gingen dort wohl mit geringen Erwartungen an den Start: Bei der Generalprobe in Engelberg flogen Hannah Wiegele ",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T15:00:00+01:00",
+      "end": "2026-12-29T17:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Rzymie - mecz finałowy gry pojedynczej: Jannik Sinner - Casper Ruud",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T16:00:00+01:00",
+      "end": "2026-12-29T16:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Zawody Pucharu Świata w Oberstdorfie - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T16:00:00+01:00",
+      "end": "2026-12-29T18:45:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Oberstdorf Men",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T16:30:00+01:00",
+      "end": "2026-12-29T18:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T17:20:00+01:00",
+      "end": "2026-12-29T20:20:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T18:30:00+01:00",
+      "end": "2026-12-29T19:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T20:00:00+01:00",
+      "end": "2026-12-29T21:40:00+01:00",
+      "sport": "tenis",
+      "name": "How Florida Built the Modern Tenis",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T20:20:00+01:00",
+      "end": "2026-12-29T23:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T22:00:00+01:00",
+      "end": "2026-12-30T00:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-29T23:00:00+01:00",
+      "end": "2026-12-30T01:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T00:00:00+01:00",
+      "end": "2026-12-30T01:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T00:00:00+01:00",
+      "end": "2026-12-30T01:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Oberstdorf Men",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T00:20:00+01:00",
+      "end": "2026-12-30T02:10:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna: Liga Narodów - mecz: Polska - Rumunia",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T01:00:00+01:00",
+      "end": "2026-12-30T03:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T03:20:00+01:00",
+      "end": "2026-12-30T05:55:00+01:00",
+      "sport": "lekkoatletyka",
+      "name": "Lekkoatletyka: Diamentowa Liga w Chorzowie - 2. dzień",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T05:00:00+01:00",
+      "end": "2026-12-30T06:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T06:00:00+01:00",
+      "end": "2026-12-30T09:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka kobiet: Mistrzostwa Europy 2026 - mecz ćwierćfinałowy: Polska - Holandia",
       "channel": "Polsat Sport",
       "description": "",
       "epgSaysLive": false,
