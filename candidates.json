@@ -1,39 +1,9 @@
 {
-  "updatedAt": "2026-12-26T15:14:45.482821+01:00",
+  "updatedAt": "2026-12-26T21:21:43.240283+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-26T15:00:00+01:00",
-      "end": "2026-12-26T17:40:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Wimbledon - mecz finałowy gry pojedynczej kobiet: Karolína Muchová - Linda Nosková",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-26T17:00:00+01:00",
-      "end": "2026-12-26T18:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej mężczyzn: Flavio Cobolli - Alexander Zverev",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-26T17:30:00+01:00",
-      "end": "2026-12-26T19:55:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej The Six - mecz półfinałowy",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-26T17:40:00+01:00",
       "end": "2026-12-26T22:00:00+01:00",
@@ -949,6 +919,266 @@
       "end": "2026-12-30T09:00:00+01:00",
       "sport": "siatkowka",
       "name": "Siatkówka kobiet: Mistrzostwa Europy 2026 - mecz ćwierćfinałowy: Polska - Holandia",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T07:00:00+01:00",
+      "end": "2026-12-30T08:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Madrycie - mecz finałowy gry pojedynczej: Jannik Sinner - Alexander Zverev",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T07:00:00+01:00",
+      "end": "2026-12-30T08:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T08:30:00+01:00",
+      "end": "2026-12-30T11:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Rzymie - mecz finałowy gry pojedynczej: Jannik Sinner - Casper Ruud",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T09:00:00+01:00",
+      "end": "2026-12-30T11:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T09:00:00+01:00",
+      "end": "2026-12-30T12:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Liga Narodów - mecz finałowy: Polska - USA",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T10:45:00+01:00",
+      "end": "2026-12-30T11:45:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T11:00:00+01:00",
+      "end": "2026-12-30T13:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Montrealu - mecz 1. rundy gry pojedynczej: Hubert Hurkacz - Marcos Giron",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T12:00:00+01:00",
+      "end": "2026-12-30T15:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T13:00:00+01:00",
+      "end": "2026-12-30T15:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T13:00:00+01:00",
+      "end": "2026-12-30T15:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Montrealu - mecz 2. rundy gry pojedynczej: Hubert Hurkacz - Alejandro Tabilo",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T13:30:00+01:00",
+      "end": "2026-12-30T14:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T13:30:00+01:00",
+      "end": "2026-12-30T14:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Oberstdorf Men",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T15:00:00+01:00",
+      "end": "2026-12-30T17:20:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T15:00:00+01:00",
+      "end": "2026-12-30T17:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Szanghaju - mecz 2. rundy gry pojedynczej: Novak Djoković - Hubert Hurkacz",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T17:00:00+01:00",
+      "end": "2026-12-30T19:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP Finals w Turynie - mecz finałowy gry pojedynczej: Alexander Zverev - Carlos Alcaraz",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T17:20:00+01:00",
+      "end": "2026-12-30T20:20:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T20:20:00+01:00",
+      "end": "2026-12-30T23:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T21:15:00+01:00",
+      "end": "2026-12-30T22:45:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-30T23:00:00+01:00",
+      "end": "2026-12-31T01:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-31T00:00:00+01:00",
+      "end": "2026-12-31T01:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-31T00:10:00+01:00",
+      "end": "2026-12-31T02:05:00+01:00",
+      "sport": "pilka",
+      "name": "Piłka nożna: Liga Narodów - mecz: Polska - Szwecja",
+      "channel": "TVP Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-31T01:00:00+01:00",
+      "end": "2026-12-31T03:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-31T01:30:00+01:00",
+      "end": "2026-12-31T03:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-31T03:00:00+01:00",
+      "end": "2026-12-31T05:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-31T05:00:00+01:00",
+      "end": "2026-12-31T06:00:00+01:00",
+      "sport": "tenis",
+      "name": "Best of Australian Open",
+      "channel": "Eurosport 2",
+      "description": "Przypomnienie najciekawszych pojedynków minionej edycji wielkoszlemowego Australian Open. W programie między innymi skróty meczów z udziałem polskich tenisistek oraz tenisistów.",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-31T06:00:00+01:00",
+      "end": "2026-12-31T09:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
       "channel": "Polsat Sport",
       "description": "",
       "epgSaysLive": false,
