@@ -1,22 +1,8 @@
 {
-  "updatedAt": "2026-12-26T09:59:12.389058+01:00",
+  "updatedAt": "2026-12-26T15:14:45.411859+01:00",
   "source": "Live Tennis API",
   "note": "Zaplanowane mecze z polskim zawodnikiem wedlug aktualnej odpowiedzi API; kanal TV wymaga osobnej weryfikacji.",
   "matches": [
-    {
-      "id": 235001,
-      "start": "2026-12-26T10:30:00+01:00",
-      "sport": "tenis",
-      "name": "Mirra Andreeva – Iga Swiatek",
-      "tournament": "The Six",
-      "tour": null,
-      "tier": "exhibition",
-      "doubles": false,
-      "status": "upcoming",
-      "channel": null,
-      "broadcastVerified": false,
-      "polishParticipantConfirmedByApi": true
-    },
     {
       "id": 234982,
       "start": "2027-01-01T10:00:00+01:00",
