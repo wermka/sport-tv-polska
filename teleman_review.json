@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:04:56.514771+01:00",
+  "updatedAt": "2026-12-27T14:54:10.549966+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
@@ -24,7 +24,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
       "dateLabel": "poniedziałek, 28 grudnia",
@@ -156,7 +156,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
     },
     {
       "dateLabel": "piątek, 1 stycznia",
@@ -196,6 +196,17 @@
       "timeLabel": "16:30",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "piątek, 1 stycznia",
+      "timeLabel": "17:45",
+      "channel": "TVN",
+      "title": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen 2. seria",
       "sport": "skoki",
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
