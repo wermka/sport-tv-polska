@@ -1,129 +1,9 @@
 {
-  "updatedAt": "2026-12-28T17:27:11.952964+01:00",
+  "updatedAt": "2026-12-28T23:55:44.716790+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-28T15:00:00+01:00",
-      "end": "2026-12-28T17:40:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej The Six - mecz półfinałowy gry pojedynczej",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T15:00:00+01:00",
-      "end": "2026-12-28T18:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Wimbledon - mecz finałowy gry pojedynczej kobiet: Karolína Muchová - Linda Nosková",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T16:45:00+01:00",
-      "end": "2026-12-28T17:45:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T17:30:00+01:00",
-      "end": "2026-12-28T20:05:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej The Six - mecz finałowy gry pojedynczej",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T17:30:00+01:00",
-      "end": "2026-12-28T18:50:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Oberstdorf Men",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T17:40:00+01:00",
-      "end": "2026-12-28T22:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Wimbledon - mecz finałowy gry pojedynczej mężczyzn: Jannik Sinner - Alexander Zverev",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T17:45:00+01:00",
-      "end": "2026-12-28T18:50:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie - kwalifikacje",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T18:50:00+01:00",
-      "end": "2026-12-28T19:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T18:50:00+01:00",
-      "end": "2026-12-28T19:30:00+01:00",
-      "sport": "skoki",
-      "name": "Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Women's Oberstdorf",
-      "channel": "Eurosport 1",
-      "description": "In diesem Winter feierten die Damen ihre Vierschanzentournee-Premiere. Oberstdorf war wie bei den Herren die erste Station. Die ÖSV-Damen gingen dort wohl mit geringen Erwartungen an den Start: Bei der Generalprobe in Engelberg flogen Hannah Wiegele ",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T19:00:00+01:00",
-      "end": "2026-12-28T21:30:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Liga Narodów - mecz finałowy: Polska - USA",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T20:05:00+01:00",
-      "end": "2026-12-28T23:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej The Six - mecz finałowy",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T21:00:00+01:00",
-      "end": "2026-12-28T22:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Oberstdorfie",
-      "channel": "Eurosport 2",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-28T21:30:00+01:00",
       "end": "2026-12-29T00:00:00+01:00",
@@ -975,6 +855,16 @@
       "verifiedLive": false
     },
     {
+      "start": "2026-12-31T18:25:00+01:00",
+      "end": "2026-12-31T20:05:00+01:00",
+      "sport": "tenis",
+      "name": "How Florida Built the Modern Tenis",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
       "start": "2026-12-31T19:00:00+01:00",
       "end": "2026-12-31T21:30:00+01:00",
       "sport": "siatkowka",
@@ -1001,6 +891,16 @@
       "name": "Best of Australian Open",
       "channel": "Eurosport 2",
       "description": "Przypomnienie najciekawszych pojedynków minionej edycji wielkoszlemowego Australian Open. W programie między innymi skróty meczów z udziałem polskich tenisistek oraz tenisistów.",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-31T20:05:00+01:00",
+      "end": "2026-12-31T21:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "channel": "Eurosport 1",
+      "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -1041,6 +941,16 @@
       "name": "Siatkówka kobiet: Mistrzostwa Europy 2026 - mecz ćwierćfinałowy: Polska - Holandia",
       "channel": "Polsat Sport",
       "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2026-12-31T23:00:00+01:00",
+      "end": "2027-01-01T00:00:00+01:00",
+      "sport": "tenis",
+      "name": "Best of Australian Open",
+      "channel": "Eurosport 1",
+      "description": "Przypomnienie najciekawszych pojedynków minionej edycji wielkoszlemowego Australian Open. W programie między innymi skróty meczów z udziałem polskich tenisistek oraz tenisistów.",
       "epgSaysLive": false,
       "verifiedLive": false
     },
@@ -1138,8 +1048,518 @@
       "start": "2027-01-01T06:00:00+01:00",
       "end": "2027-01-01T09:00:00+01:00",
       "sport": "siatkowka",
-      "name": "Siatkówka kobiet: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
       "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T07:00:00+01:00",
+      "end": "2027-01-01T09:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Chorwacja - Kazachstan - mecz gry mieszanej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T07:00:00+01:00",
+      "end": "2027-01-01T08:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T09:00:00+01:00",
+      "end": "2027-01-01T11:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T09:00:00+01:00",
+      "end": "2027-01-01T12:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T09:30:00+01:00",
+      "end": "2027-01-01T10:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup - studio",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T10:00:00+01:00",
+      "end": "2027-01-01T12:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Polska - Szwajcaria - mecz gry pojedynczej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T10:00:00+01:00",
+      "end": "2027-01-01T12:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Montrealu - mecz 1. rundy gry pojedynczej: Hubert Hurkacz - Marcos Giron",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T10:30:00+01:00",
+      "end": "2027-01-01T11:40:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T10:30:00+01:00",
+      "end": "2027-01-01T11:40:00+01:00",
+      "sport": "skoki",
+      "name": "Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Garmisch-Partenkirchen Women",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T11:15:00+01:00",
+      "end": "2027-01-01T12:15:00+01:00",
+      "sport": "tenis",
+      "name": "Best of Australian Open",
+      "channel": "Eurosport 2",
+      "description": "Przypomnienie najciekawszych pojedynków minionej edycji wielkoszlemowego Australian Open. W programie między innymi skróty meczów z udziałem polskich tenisistek oraz tenisistów.",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T12:00:00+01:00",
+      "end": "2027-01-01T14:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Polska - Szwajcaria - mecz gry pojedynczej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T12:00:00+01:00",
+      "end": "2027-01-01T14:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Szanghaju - mecz 2. rundy gry pojedynczej: Novak Djoković - Hubert Hurkacz",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T12:45:00+01:00",
+      "end": "2027-01-01T14:05:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen - kwalifikacje",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T12:45:00+01:00",
+      "end": "2027-01-01T14:05:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Garmisch-Partenkirchen Men",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T13:00:00+01:00",
+      "end": "2027-01-01T15:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T13:30:00+01:00",
+      "end": "2027-01-01T14:05:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen - kwalifikacje",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T14:00:00+01:00",
+      "end": "2027-01-01T15:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Polska - Szwajcaria - mecz gry mieszanej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T14:00:00+01:00",
+      "end": "2027-01-01T15:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Madrycie - mecz finałowy gry pojedynczej: Jannik Sinner - Alexander Zverev",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T14:45:00+01:00",
+      "end": "2027-01-01T15:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T15:00:00+01:00",
+      "end": "2027-01-01T17:30:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T15:00:00+01:00",
+      "end": "2027-01-01T17:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej ATP w Rzymie - mecz finałowy gry pojedynczej: Jannik Sinner - Casper Ruud",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T15:00:00+01:00",
+      "end": "2027-01-01T16:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen - trening",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T15:30:00+01:00",
+      "end": "2027-01-01T16:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup - studio",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T16:00:00+01:00",
+      "end": "2027-01-01T16:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T16:00:00+01:00",
+      "end": "2027-01-01T18:25:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup - mecz: Polska - Szwajcaria",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T16:00:00+01:00",
+      "end": "2027-01-01T18:45:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Garmisch-Partenkirchen Men",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T16:30:00+01:00",
+      "end": "2027-01-01T18:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T18:30:00+01:00",
+      "end": "2027-01-01T19:15:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen - studio",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-01T23:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-01T21:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T20:30:00+01:00",
+      "end": "2027-01-01T23:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Polska - Szwajcaria",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T21:30:00+01:00",
+      "end": "2027-01-01T23:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T22:00:00+01:00",
+      "end": "2027-01-01T23:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skispringen: Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Garmisch-Partenkirchen Men",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T22:30:00+01:00",
+      "end": "2027-01-02T00:30:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T23:00:00+01:00",
+      "end": "2027-01-02T01:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Polska - Szwajcaria",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-01T23:30:00+01:00",
+      "end": "2027-01-02T02:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T00:00:00+01:00",
+      "end": "2027-01-02T01:00:00+01:00",
+      "sport": "tenis",
+      "name": "Best of Australian Open",
+      "channel": "Eurosport 1",
+      "description": "Przypomnienie najciekawszych pojedynków minionej edycji wielkoszlemowego Australian Open. W programie między innymi skróty meczów z udziałem polskich tenisistek oraz tenisistów.",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T00:00:00+01:00",
+      "end": "2027-01-02T01:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "channel": "Eurosport 2",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T00:00:00+01:00",
+      "end": "2027-01-02T01:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: Turniej Australian Open w Melbourne - best of",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T00:30:00+01:00",
+      "end": "2027-01-02T06:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T00:30:00+01:00",
+      "end": "2027-01-02T02:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Francja - Wielka Brytania - mecz gry pojedynczej: Diane Parry - Emma Raducanu",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T01:00:00+01:00",
+      "end": "2027-01-02T03:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Polska - Szwajcaria",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T01:30:00+01:00",
+      "end": "2027-01-02T03:00:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "channel": "Eurosport 1",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T02:00:00+01:00",
+      "end": "2027-01-02T04:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T02:30:00+01:00",
+      "end": "2027-01-02T04:30:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Francja - Wielka Brytania - mecz gry pojedynczej: Arthur Fils - Arthur Fery",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T03:00:00+01:00",
+      "end": "2027-01-02T05:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Włochy - Dania - mecz gry pojedynczej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T04:00:00+01:00",
+      "end": "2027-01-02T06:00:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T04:30:00+01:00",
+      "end": "2027-01-02T06:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup 2027 - mecz gry mieszanej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T05:00:00+01:00",
+      "end": "2027-01-02T07:00:00+01:00",
+      "sport": "tenis",
+      "name": "Tenis: United Cup: Włochy - Dania - mecz gry pojedynczej",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T06:00:00+01:00",
+      "end": "2027-01-02T07:30:00+01:00",
+      "sport": "siatkowka",
+      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy",
+      "channel": "Polsat Sport",
+      "description": "",
+      "epgSaysLive": false,
+      "verifiedLive": false
+    },
+    {
+      "start": "2027-01-02T06:00:00+01:00",
+      "end": "2027-01-02T07:30:00+01:00",
+      "sport": "skoki",
+      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
+      "channel": "Eurosport 2",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
