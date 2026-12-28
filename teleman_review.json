@@ -1,22 +1,11 @@
 {
-  "updatedAt": "2026-12-27T23:16:46.390765+01:00",
+  "updatedAt": "2026-12-28T13:20:43.174926+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
     {
-      "dateLabel": "poniedziałek, 28 grudnia",
-      "timeLabel": "9:00",
-      "channel": "Eurosport 1",
-      "title": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie trening",
-      "sport": "skoki",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_participant_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "poniedziałek, 28 grudnia",
+      "dateLabel": "dziś, 28 grudnia",
       "timeLabel": "13:25",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Oberstdorfie kwalifikacje",
@@ -27,7 +16,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "poniedziałek, 28 grudnia",
+      "dateLabel": "dziś, 28 grudnia",
       "timeLabel": "15:15",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Oberstdorfie",
@@ -38,7 +27,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "poniedziałek, 28 grudnia",
+      "dateLabel": "dziś, 28 grudnia",
       "timeLabel": "17:45",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie: Turniej Czterech Skoczni w Oberstdorfie kwalifikacje",
@@ -123,7 +112,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "noc czw./pt., 31 grudnia na 1 stycznia",
@@ -134,7 +123,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "piątek, 1 stycznia",
@@ -145,7 +134,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "piątek, 1 stycznia",
@@ -182,6 +171,17 @@
     },
     {
       "dateLabel": "piątek, 1 stycznia",
+      "timeLabel": "15:00",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen trening",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+    },
+    {
+      "dateLabel": "piątek, 1 stycznia",
       "timeLabel": "16:30",
       "channel": "TVN",
       "title": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen 1. seria",
@@ -189,7 +189,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
     },
     {
       "dateLabel": "piątek, 1 stycznia",
@@ -200,7 +200,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
     },
     {
       "dateLabel": "piątek, 1 stycznia",
@@ -262,6 +262,39 @@
       "timeLabel": "5:00",
       "channel": "Polsat Sport 1",
       "title": "Tenis: United Cup: Włochy - Dania mecz gry pojedynczej",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "sobota, 2 stycznia",
+      "timeLabel": "7:00",
+      "channel": "Polsat Sport 1",
+      "title": "Tenis: United Cup: Włochy - Dania mecz gry mieszanej",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "sobota, 2 stycznia",
+      "timeLabel": "7:30",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: United Cup: Czechy - Grecja mecz gry pojedynczej: Linda Noskova - Maria Sakkari",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "sobota, 2 stycznia",
+      "timeLabel": "9:30",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: United Cup: Czechy - Grecja mecz gry pojedynczej: Jiri Lehecka - Stefanos Tsitsipas",
       "sport": "tenis",
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",

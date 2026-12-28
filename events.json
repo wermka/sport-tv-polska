@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:16:46.425044+01:00",
+  "updatedAt": "2026-12-28T13:20:43.205685+01:00",
   "source": "Upcoming Polish tennis fixtures from API; TV channel requires Teleman LIVE",
   "events": [
     {
@@ -27,6 +27,38 @@
       "tournament": "ATP United Cup",
       "matchId": "234985",
       "matchScheduledStart": "2027-01-01T11:30:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    },
+    {
+      "start": "2027-01-04T03:00:00+01:00",
+      "displayUntil": "2027-01-04T07:00:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Yannick Hanfmann – Hubert Hurkacz",
+      "tournament": "ATP United Cup",
+      "matchId": "235277",
+      "matchScheduledStart": "2027-01-04T03:00:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    },
+    {
+      "start": "2027-01-04T04:30:00+01:00",
+      "displayUntil": "2027-01-04T08:30:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Tamara Korpatsch – Maja Chwalinska",
+      "tournament": "WTA United Cup",
+      "matchId": "235281",
+      "matchScheduledStart": "2027-01-04T04:30:00+01:00",
       "matchScheduled": true,
       "timeType": "match_planned",
       "channel": null,
