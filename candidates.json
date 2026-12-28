@@ -1,59 +1,9 @@
 {
-  "updatedAt": "2026-12-28T13:20:25.167337+01:00",
+  "updatedAt": "2026-12-28T17:27:11.952964+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
-    {
-      "start": "2026-12-28T12:20:00+01:00",
-      "end": "2026-12-28T15:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej Wimbledon - mecz 3. rundy gry pojedynczej: Alexandra Eala - Iga Świątek",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T13:00:00+01:00",
-      "end": "2026-12-28T15:00:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: Mistrzostwa Europy 2026 - mecz finałowy: Francja - Polska",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T13:00:00+01:00",
-      "end": "2026-12-28T13:25:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Zawody Pucharu Świata w Engelbergu",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T13:25:00+01:00",
-      "end": "2026-12-28T14:30:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Oberstdorfie - kwalifikacje",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T14:30:00+01:00",
-      "end": "2026-12-28T15:15:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Oberstdorfie - studio",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
     {
       "start": "2026-12-28T15:00:00+01:00",
       "end": "2026-12-28T17:40:00+01:00",
@@ -70,26 +20,6 @@
       "sport": "tenis",
       "name": "Tenis: Turniej Wimbledon - mecz finałowy gry pojedynczej kobiet: Karolína Muchová - Linda Nosková",
       "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T15:00:00+01:00",
-      "end": "2026-12-28T17:00:00+01:00",
-      "sport": "skoki",
-      "name": "Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Women's Oberstdorf",
-      "channel": "Eurosport 1",
-      "description": "In diesem Winter feierten die Damen ihre Vierschanzentournee-Premiere. Oberstdorf war wie bei den Herren die erste Station. Die ÖSV-Damen gingen dort wohl mit geringen Erwartungen an den Start: Bei der Generalprobe in Engelberg flogen Hannah Wiegele ",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2026-12-28T15:15:00+01:00",
-      "end": "2026-12-28T16:45:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Oberstdorfie",
-      "channel": "Eurosport 1",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false
