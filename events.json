@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-31T00:39:52.258492+01:00",
+  "updatedAt": "2026-12-31T15:25:57.003025+01:00",
   "source": "Upcoming Polish tennis fixtures from API; TV channel requires Teleman LIVE",
   "events": [
+    {
+      "start": "2027-01-01T04:00:00+01:00",
+      "displayUntil": "2027-01-01T08:00:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Katarzyna Kawa – Jil Teichmann",
+      "tournament": "WTA Brisbane",
+      "matchId": "235757",
+      "matchScheduledStart": "2027-01-01T04:00:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    },
     {
       "start": "2027-01-01T10:00:00+01:00",
       "displayUntil": "2027-01-01T14:00:00+01:00",
