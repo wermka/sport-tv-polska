@@ -1,55 +1,11 @@
 {
-  "updatedAt": "2026-12-31T23:10:14.531038+01:00",
+  "updatedAt": "2027-01-01T12:48:18.318766+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
     {
-      "dateLabel": "noc czw./pt., 31 grudnia na 1 stycznia",
-      "timeLabel": "3:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: United Cup: Chorwacja - Kazachstan mecz gry pojedynczej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "noc czw./pt., 31 grudnia na 1 stycznia",
-      "timeLabel": "5:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: United Cup: Chorwacja - Kazachstan mecz gry pojedynczej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "piątek, 1 stycznia",
-      "timeLabel": "7:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: United Cup: Chorwacja - Kazachstan mecz gry mieszanej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "piątek, 1 stycznia",
-      "timeLabel": "10:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: United Cup: Polska - Szwajcaria mecz gry pojedynczej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "piątek, 1 stycznia",
+      "dateLabel": "dziś, 1 stycznia",
       "timeLabel": "12:00",
       "channel": "Polsat Sport 1",
       "title": "Tenis: United Cup: Polska - Szwajcaria mecz gry pojedynczej",
@@ -60,7 +16,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "piątek, 1 stycznia",
+      "dateLabel": "dziś, 1 stycznia",
       "timeLabel": "14:00",
       "channel": "Polsat Sport 1",
       "title": "Tenis: United Cup: Polska - Szwajcaria mecz gry mieszanej",
@@ -71,7 +27,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "piątek, 1 stycznia",
+      "dateLabel": "dziś, 1 stycznia",
       "timeLabel": "15:00",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen trening",
@@ -82,7 +38,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "piątek, 1 stycznia",
+      "dateLabel": "dziś, 1 stycznia",
       "timeLabel": "16:30",
       "channel": "TVN",
       "title": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen 1. seria",
@@ -90,10 +46,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "piątek, 1 stycznia",
+      "dateLabel": "dziś, 1 stycznia",
       "timeLabel": "16:30",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen",
@@ -101,10 +57,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "piątek, 1 stycznia",
+      "dateLabel": "dziś, 1 stycznia",
       "timeLabel": "17:45",
       "channel": "TVN",
       "title": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen 2. seria",
@@ -178,7 +134,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "sobota, 2 stycznia",
@@ -189,7 +145,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "sobota, 2 stycznia",
@@ -200,7 +156,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "sobota, 2 stycznia",
@@ -211,7 +167,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "sobota, 2 stycznia",
@@ -266,7 +222,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
     },
     {
       "dateLabel": "sobota, 2 stycznia",
@@ -277,7 +233,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
     },
     {
       "dateLabel": "noc sob./niedz., 2 na 3 stycznia",
@@ -310,7 +266,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "noc sob./niedz., 2 na 3 stycznia",
@@ -321,7 +277,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "noc sob./niedz., 2 na 3 stycznia",
@@ -332,7 +288,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -343,7 +299,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -354,7 +310,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -365,7 +321,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -442,7 +398,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -453,7 +409,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -463,6 +419,50 @@
       "sport": "skoki",
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "noc niedz./pon., 3 na 4 stycznia",
+      "timeLabel": "0:30",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: United Cup: Czechy - Węgry mecz gry pojedynczej: Jiri Lehecka - Fabian Marozsan",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "noc niedz./pon., 3 na 4 stycznia",
+      "timeLabel": "2:30",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: United Cup: Czechy - Węgry mecz gry pojedynczej: Linda Noskova - Anna Bondar",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "noc niedz./pon., 3 na 4 stycznia",
+      "timeLabel": "3:00",
+      "channel": "Polsat Sport 1",
+      "title": "Tenis: United Cup: Polska - Niemcy mecz gry pojedynczej",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "noc niedz./pon., 3 na 4 stycznia",
+      "timeLabel": "4:30",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: United Cup: Czechy - Węgry mecz gry mieszanej",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
       "verified": false,
       "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
     },
