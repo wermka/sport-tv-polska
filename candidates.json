@@ -1,85 +1,15 @@
 {
-  "updatedAt": "2027-01-01T12:46:36.564750+01:00",
+  "updatedAt": "2027-01-01T15:52:41.769236+01:00",
   "source": "XMLTV; entries unverified",
   "epgAvailable": true,
   "error": null,
   "events": [
     {
-      "start": "2027-01-01T12:00:00+01:00",
-      "end": "2027-01-01T14:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: United Cup: Polska - Szwajcaria - mecz gry pojedynczej",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2027-01-01T12:00:00+01:00",
-      "end": "2027-01-01T14:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej ATP w Szanghaju - mecz 2. rundy gry pojedynczej: Novak Djoković - Hubert Hurkacz",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2027-01-01T12:45:00+01:00",
-      "end": "2027-01-01T14:05:00+01:00",
-      "sport": "skoki",
-      "name": "Skispringen: Vierschanzentournee FIS Ski Jumping Four Hills Tournament: Garmisch-Partenkirchen Men",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2027-01-01T13:00:00+01:00",
-      "end": "2027-01-01T15:00:00+01:00",
-      "sport": "siatkowka",
-      "name": "Siatkówka mężczyzn: TAURON Puchar Polski - mecz ćwierćfinałowy: CUK Anioły Toruń - PGE Projekt Warszawa",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2027-01-01T13:30:00+01:00",
-      "end": "2027-01-01T14:05:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen - kwalifikacje",
-      "channel": "Eurosport 1",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
       "start": "2027-01-01T14:00:00+01:00",
-      "end": "2027-01-01T15:30:00+01:00",
+      "end": "2027-01-01T16:00:00+01:00",
       "sport": "tenis",
       "name": "Tenis: United Cup: Polska - Szwajcaria - mecz gry mieszanej",
       "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2027-01-01T14:00:00+01:00",
-      "end": "2027-01-01T15:00:00+01:00",
-      "sport": "tenis",
-      "name": "Tenis: Turniej ATP w Madrycie - mecz finałowy gry pojedynczej: Jannik Sinner - Alexander Zverev",
-      "channel": "Polsat Sport",
-      "description": "",
-      "epgSaysLive": false,
-      "verifiedLive": false
-    },
-    {
-      "start": "2027-01-01T14:45:00+01:00",
-      "end": "2027-01-01T15:00:00+01:00",
-      "sport": "skoki",
-      "name": "Skoki narciarskie: Turniej Czterech Skoczni w Garmisch-Partenkirchen - studio",
-      "channel": "Eurosport 1",
       "description": "",
       "epgSaysLive": false,
       "verifiedLive": false

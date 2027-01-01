@@ -1,31 +1,9 @@
 {
-  "updatedAt": "2027-01-01T12:48:18.318766+01:00",
+  "updatedAt": "2027-01-01T15:52:58.614629+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
-    {
-      "dateLabel": "dziś, 1 stycznia",
-      "timeLabel": "12:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: United Cup: Polska - Szwajcaria mecz gry pojedynczej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "dziś, 1 stycznia",
-      "timeLabel": "14:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: United Cup: Polska - Szwajcaria mecz gry mieszanej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
     {
       "dateLabel": "dziś, 1 stycznia",
       "timeLabel": "15:00",
@@ -68,7 +46,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
       "dateLabel": "noc pt./sob., 1 na 2 stycznia",
@@ -178,7 +156,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "sobota, 2 stycznia",
@@ -189,7 +167,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "sobota, 2 stycznia",
@@ -200,7 +178,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "sobota, 2 stycznia",
@@ -332,7 +310,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -343,7 +321,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -354,7 +332,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -365,7 +343,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -420,7 +398,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
     },
     {
       "dateLabel": "noc niedz./pon., 3 na 4 stycznia",
@@ -467,15 +445,81 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
     },
     {
-      "dateLabel": "1 stycznia",
-      "timeLabel": "12:00",
-      "channel": "Eleven Sports 1",
-      "title": "Tenis: United Cup: Polska - Szwajcaria mecz gry pojedynczej: Hubert Hurkacz - Jérôme Kym",
+      "dateLabel": "noc niedz./pon., 3 na 4 stycznia",
+      "timeLabel": "5:00",
+      "channel": "Polsat Sport 1",
+      "title": "Tenis: United Cup: Polska - Niemcy mecz gry pojedynczej",
       "sport": "tenis",
       "telemanLiveBadge": true,
-      "participantEvidence": "both_tennis_surnames_named",
+      "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://m.teleman.pl/stations/Eleven-Sports-1?date=2027-01-01"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "poniedziałek, 4 stycznia",
+      "timeLabel": "7:00",
+      "channel": "Polsat Sport 1",
+      "title": "Tenis: United Cup: Polska - Niemcy mecz gry mieszanej",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "poniedziałek, 4 stycznia",
+      "timeLabel": "7:30",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: United Cup: Hiszpania - Argentyna mecz gry pojedynczej: Paula Badosa - Solana Sierra",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "poniedziałek, 4 stycznia",
+      "timeLabel": "9:30",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: United Cup: Hiszpania - Argentyna mecz gry pojedynczej: Rafael Jodar - Tomas Martin Etcheverry",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "poniedziałek, 4 stycznia",
+      "timeLabel": "10:00",
+      "channel": "Polsat Sport 1",
+      "title": "Tenis: United Cup: USA - Chorwacja mecz gry pojedynczej",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "poniedziałek, 4 stycznia",
+      "timeLabel": "11:30",
+      "channel": "Polsat Sport 2",
+      "title": "Tenis: United Cup: Hiszpania - Argentyna mecz gry mieszanej",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "poniedziałek, 4 stycznia",
+      "timeLabel": "12:00",
+      "channel": "Polsat Sport 1",
+      "title": "Tenis: United Cup: USA - Chorwacja mecz gry pojedynczej",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_tennis_match_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
     }
   ]
 }
