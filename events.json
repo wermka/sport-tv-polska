@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:25:00.216703+01:00",
+  "updatedAt": "2027-01-02T09:29:28.021177+01:00",
   "source": "Upcoming Polish tennis fixtures from API; TV channel requires Teleman LIVE",
   "events": [
     {
@@ -11,6 +11,22 @@
       "tournament": "WTA Brisbane",
       "matchId": "235858",
       "matchScheduledStart": "2027-01-03T01:00:00+01:00",
+      "matchScheduled": true,
+      "timeType": "match_planned",
+      "channel": null,
+      "verifiedLive": false,
+      "sourceUrl": "https://api.livetennisapi.com/",
+      "verification": "Upcoming Polish fixture from Live Tennis API; TV unconfirmed"
+    },
+    {
+      "start": "2027-01-04T00:00:00+01:00",
+      "displayUntil": "2027-01-04T04:00:00+01:00",
+      "endConfirmedByEpg": false,
+      "sport": "tenis",
+      "name": "Magda Linette – Xiyu Wang",
+      "tournament": "WTA Auckland",
+      "matchId": "236001",
+      "matchScheduledStart": "2027-01-04T00:00:00+01:00",
       "matchScheduled": true,
       "timeType": "match_planned",
       "channel": null,

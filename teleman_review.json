@@ -1,88 +1,11 @@
 {
-  "updatedAt": "2027-01-01T21:25:00.180968+01:00",
+  "updatedAt": "2027-01-02T09:29:27.984823+01:00",
   "source": "Teleman, zbiorcza ramówka LIVE (dane diagnostyczne)",
   "warning": "LIVE = oznaczenie w ramówce. Nie potwierdza udziału Polaków ani rzeczywistego terminu zawodów. Nie publikować w events.json.",
   "pagesChecked": 6,
   "rows": [
     {
-      "dateLabel": "noc pt./sob., 1 na 2 stycznia",
-      "timeLabel": "0:30",
-      "channel": "Polsat Sport 2",
-      "title": "Tenis: United Cup: Francja - Wielka Brytania mecz gry pojedynczej: Diane Parry - Emma Raducanu",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "noc pt./sob., 1 na 2 stycznia",
-      "timeLabel": "2:30",
-      "channel": "Polsat Sport 2",
-      "title": "Tenis: United Cup: Francja - Wielka Brytania mecz gry pojedynczej: Arthur Fils - Arthur Fery",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "noc pt./sob., 1 na 2 stycznia",
-      "timeLabel": "3:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: United Cup: Włochy - Dania mecz gry pojedynczej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "noc pt./sob., 1 na 2 stycznia",
-      "timeLabel": "4:30",
-      "channel": "Polsat Sport 2",
-      "title": "Tenis: United Cup 2027 mecz gry mieszanej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "noc pt./sob., 1 na 2 stycznia",
-      "timeLabel": "5:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: United Cup: Włochy - Dania mecz gry pojedynczej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "sobota, 2 stycznia",
-      "timeLabel": "7:00",
-      "channel": "Polsat Sport 1",
-      "title": "Tenis: United Cup: Włochy - Dania mecz gry mieszanej",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "sobota, 2 stycznia",
-      "timeLabel": "7:30",
-      "channel": "Polsat Sport 2",
-      "title": "Tenis: United Cup: Czechy - Grecja mecz gry pojedynczej: Linda Noskova - Maria Sakkari",
-      "sport": "tenis",
-      "telemanLiveBadge": true,
-      "participantEvidence": "needs_tennis_match_check",
-      "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1"
-    },
-    {
-      "dateLabel": "sobota, 2 stycznia",
+      "dateLabel": "dziś, 2 stycznia",
       "timeLabel": "9:30",
       "channel": "Polsat Sport 2",
       "title": "Tenis: United Cup: Czechy - Grecja mecz gry pojedynczej: Jiri Lehecka - Stefanos Tsitsipas",
@@ -93,7 +16,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 2 stycznia",
+      "dateLabel": "dziś, 2 stycznia",
       "timeLabel": "10:00",
       "channel": "Polsat Sport 1",
       "title": "Tenis: United Cup: USA - Kazachstan mecz gry pojedynczej",
@@ -104,7 +27,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 2 stycznia",
+      "dateLabel": "dziś, 2 stycznia",
       "timeLabel": "11:30",
       "channel": "Polsat Sport 2",
       "title": "Tenis: United Cup: Czechy - Grecja mecz gry mieszanej",
@@ -115,7 +38,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 2 stycznia",
+      "dateLabel": "dziś, 2 stycznia",
       "timeLabel": "12:00",
       "channel": "Polsat Sport 2",
       "title": "Tenis: United Cup: USA - Kazachstan mecz gry pojedynczej: Ben Shelton - Aleksandr Szewczenko",
@@ -126,7 +49,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 2 stycznia",
+      "dateLabel": "dziś, 2 stycznia",
       "timeLabel": "13:25",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Innsbrucku kwalifikacje",
@@ -137,7 +60,7 @@
       "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 2 stycznia",
+      "dateLabel": "dziś, 2 stycznia",
       "timeLabel": "14:00",
       "channel": "Polsat Sport 2",
       "title": "Tenis: United Cup: USA - Kazachstan mecz gry mieszanej",
@@ -145,10 +68,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 2 stycznia",
+      "dateLabel": "dziś, 2 stycznia",
       "timeLabel": "15:30",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Innsbrucku",
@@ -156,10 +79,10 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1"
     },
     {
-      "dateLabel": "sobota, 2 stycznia",
+      "dateLabel": "dziś, 2 stycznia",
       "timeLabel": "17:45",
       "channel": "Eurosport 1",
       "title": "Skoki narciarskie: Turniej Czterech Skoczni w Innsbrucku kwalifikacje",
@@ -178,7 +101,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "noc sob./niedz., 2 na 3 stycznia",
@@ -189,7 +112,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "noc sob./niedz., 2 na 3 stycznia",
@@ -200,7 +123,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "noc sob./niedz., 2 na 3 stycznia",
@@ -211,7 +134,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=2"
     },
     {
       "dateLabel": "noc sob./niedz., 2 na 3 stycznia",
@@ -310,7 +233,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -321,7 +244,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_participant_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=4"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=3"
     },
     {
       "dateLabel": "niedziela, 3 stycznia",
@@ -486,7 +409,7 @@
       "telemanLiveBadge": true,
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
-      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=5"
     },
     {
       "dateLabel": "noc pon./wt., 4 na 5 stycznia",
@@ -586,6 +509,50 @@
       "participantEvidence": "needs_tennis_match_check",
       "verified": false,
       "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "wtorek, 5 stycznia",
+      "timeLabel": "13:00",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Bischofshofen kwalifikacje",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "wtorek, 5 stycznia",
+      "timeLabel": "14:15",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie kobiet: Turniej Czterech Skoczni w Bischofshofen",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "wtorek, 5 stycznia",
+      "timeLabel": "16:40",
+      "channel": "Eurosport 1",
+      "title": "Skoki narciarskie: Turniej Czterech Skoczni w Bischofshofen kwalifikacje",
+      "sport": "skoki",
+      "telemanLiveBadge": true,
+      "participantEvidence": "needs_participant_check",
+      "verified": false,
+      "sourceUrl": "https://www.teleman.pl/sport?live=1&page=6"
+    },
+    {
+      "dateLabel": "3 stycznia",
+      "timeLabel": "3:00",
+      "channel": "Eleven Sports 1",
+      "title": "Tenis: United Cup: Polska - Niemcy mecz gry pojedynczej: Hubert Hurkacz - Yannick Hanfmann",
+      "sport": "tenis",
+      "telemanLiveBadge": true,
+      "participantEvidence": "both_tennis_surnames_named",
+      "verified": false,
+      "sourceUrl": "https://m.teleman.pl/stations/Eleven-Sports-1?date=2027-01-03"
     }
   ]
 }
